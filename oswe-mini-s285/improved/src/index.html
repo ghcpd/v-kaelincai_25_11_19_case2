@@ -1,0 +1,27 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Improved Order Detail</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="topbar" role="toolbar" aria-label="Order actions">
+  <div class="bar-inner">
+    <h2>Order #0001</h2>
+    <div class="actions"><button id="btn-cancel">Cancel</button><button id="btn-reship">Reship</button><button id="btn-modify">Modify</button></div>
+  </div>
+</div>
+<div id="app">
+  <h1 class="sr-only">Order Detail - Improved View</h1>
+  <div class="grid">
+    <section id="module-base" class="card" aria-labelledby="base-title"><h3 id="base-title">Base</h3><div class="card-body"></div></section>
+    <section id="module-shipping" class="card" aria-labelledby="shipping-title"><h3 id="shipping-title">Shipping</h3><div class="card-body"></div></section>
+    <section id="module-payment" class="card" aria-labelledby="payment-title"><h3 id="payment-title">Payment</h3><div class="card-body"></div></section>
+    <section id="module-log" class="card" aria-labelledby="log-title"><h3 id="log-title">Operation Log</h3><div class="card-body"></div></section>
+  </div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
