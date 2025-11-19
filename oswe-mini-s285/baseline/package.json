@@ -1,0 +1,15 @@
+{
+  "name": "baseline-order-detail",
+  "version": "0.0.1",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "test": "node tests/run_tests.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "puppeteer": "^20.6.2"
+  }
+}

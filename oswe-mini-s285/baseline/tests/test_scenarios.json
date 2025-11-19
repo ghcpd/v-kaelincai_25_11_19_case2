@@ -1,0 +1,14 @@
+[
+  {
+    "id":"normal",
+    "description":"Standard complete order details in baseline",
+    "viewport":{"width":1200,"height":800},
+    "expect":{"modules":4,"fields_min":200}
+  },
+  {
+    "id":"responsive",
+    "description":"Mobile viewport renders single column",
+    "viewport":{"width":375,"height":800},
+    "expect":{"mobile":true}
+  }
+]

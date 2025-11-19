@@ -1,0 +1,4 @@
+Start-Process -NoNewWindow -FilePath powershell -ArgumentList "-c cd $PWD; npm start" -PassThru | Out-Null
+Start-Sleep -s 2
+# run tests
+npm test

@@ -1,0 +1,7 @@
+[
+  {"id":"normal","description":"All modules load","viewport":{"width":1200,"height":800},"expect":{"modules":4}},
+  {"id":"skeleton","description":"Skeletons appear while modules load","viewport":{"width":1200,"height":800},"expect":{"skeleton":true}},
+  {"id":"error","description":"Module failure shows error and retry works","viewport":{"width":1200,"height":800},"expect":{"retry":true}},
+  {"id":"responsive","description":"Mobile responsive single-column layout","viewport":{"width":375,"height":800},"expect":{"mobile":true}},
+  {"id":"large","description":"Large nested data is handled","viewport":{"width":1200,"height":800},"expect":{"largeHandled":true}}
+]

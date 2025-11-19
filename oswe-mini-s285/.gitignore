@@ -1,0 +1,40 @@
+# Node modules
+node_modules/
+
+# Logs
+npm-debug.log*
+logs/
+*.log
+
+# Dependency directories
+**/node_modules/
+
+# Environment files
+.env
+.env.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor directories
+.vscode/
+.idea/
+
+# Generated test artifacts
+**/results.json
+aggregated_results.json
+comparison_report.json
+
+# Puppeteer/Chromium cache
+.chromium/
+**/.local-chromium/
+
+# Lockfiles (optional)
+# package-lock.json
+# yarn.lock
+
+# Misc
+coverage/
+dist/
+build/
