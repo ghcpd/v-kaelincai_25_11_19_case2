@@ -1,0 +1,7 @@
+{
+  "scenarios": 6,
+  "baselineAvgRenderMs": 28,
+  "improvedAvgRenderMs": 9,
+  "baselineAvgFullMs": 0,
+  "improvedAvgFullMs": 205
+}

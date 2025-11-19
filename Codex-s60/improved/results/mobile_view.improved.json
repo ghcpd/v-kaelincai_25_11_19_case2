@@ -1,0 +1,16 @@
+{
+  "project": "improved",
+  "scenarioId": "mobile_view",
+  "pass": true,
+  "renderDurationMs": 2,
+  "fullLoadDurationMs": 136,
+  "moduleStatuses": {
+    "shipping": "loaded",
+    "payment": "loaded",
+    "operationLog": "loaded"
+  },
+  "actionBarVisible": true,
+  "responsiveMode": "mobile",
+  "errors": [],
+  "timestamp": "2025-11-19T07:44:37.012Z"
+}

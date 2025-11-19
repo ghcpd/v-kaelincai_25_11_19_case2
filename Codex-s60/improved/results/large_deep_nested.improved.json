@@ -1,0 +1,16 @@
+{
+  "project": "improved",
+  "scenarioId": "large_deep_nested",
+  "pass": true,
+  "renderDurationMs": 12,
+  "fullLoadDurationMs": 254,
+  "moduleStatuses": {
+    "shipping": "loaded",
+    "payment": "loaded",
+    "operationLog": "loaded"
+  },
+  "actionBarVisible": true,
+  "responsiveMode": "desktop",
+  "errors": [],
+  "timestamp": "2025-11-19T07:44:35.333Z"
+}

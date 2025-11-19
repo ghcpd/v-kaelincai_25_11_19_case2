@@ -1,0 +1,122 @@
+.order-detail-improved {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  padding: 0 16px 32px 16px;
+}
+
+.action-bar {
+  position: sticky;
+  top: 0;
+  display: flex;
+  gap: 8px;
+  background: #ffffff;
+  border-bottom: 1px solid #ddd;
+  padding: 12px 0;
+  z-index: 10;
+}
+
+.action-bar button {
+  padding: 8px 12px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.module-card {
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+  padding: 12px;
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+}
+
+.module-card header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.module-card h2 {
+  font-size: 18px;
+  margin: 0;
+}
+
+.module-card .module-content {
+  margin-top: 12px;
+}
+
+.module-card.collapsed .module-content {
+  display: none;
+}
+
+.skeleton {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.skeleton-line {
+  height: 12px;
+  background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+}
+
+@keyframes shimmer {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+.error-banner {
+  background: #fdecea;
+  color: #611a15;
+  padding: 8px;
+  border-radius: 4px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.kv-row {
+  display: flex;
+  gap: 8px;
+  font-size: 13px;
+  padding: 2px 0;
+}
+
+.kv-row .kv-key {
+  flex: 0 0 180px;
+  font-weight: 600;
+}
+
+.kv-row .kv-value {
+  flex: 1;
+  word-break: break-word;
+}
+
+.oplog {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.oplog li {
+  padding: 4px 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.order-detail-improved.mobile .cards-grid {
+  grid-template-columns: 1fr;
+}
+
+.order-detail-improved.mobile .module-card {
+  border-radius: 0;
+}

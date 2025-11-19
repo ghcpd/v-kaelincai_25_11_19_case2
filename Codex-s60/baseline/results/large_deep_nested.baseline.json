@@ -1,0 +1,10 @@
+{
+  "project": "baseline",
+  "scenarioId": "large_deep_nested",
+  "pass": true,
+  "error": null,
+  "fieldCount": 200,
+  "actionBarVisible": false,
+  "renderDurationMs": 24,
+  "timestamp": "2025-11-19T07:44:27.564Z"
+}

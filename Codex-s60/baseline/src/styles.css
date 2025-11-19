@@ -1,0 +1,59 @@
+.order-detail-baseline {
+  font-family: Arial, sans-serif;
+  padding: 16px;
+}
+
+.fields-table {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  max-height: 70vh;
+  overflow: auto;
+  border: 1px solid #ddd;
+  padding: 8px;
+}
+
+.field-row {
+  display: flex;
+  gap: 8px;
+  font-size: 12px;
+}
+
+.field-key {
+  flex: 0 0 200px;
+  font-weight: bold;
+}
+
+.field-value {
+  flex: 1;
+  word-break: break-all;
+}
+
+.operations-hidden {
+  margin-top: 24px;
+  font-size: 12px;
+}
+
+.operations-hidden .menu-level-1 {
+  position: relative;
+  display: inline-block;
+  padding: 4px 8px;
+  background: #f5f5f5;
+  border: 1px solid #ccc;
+}
+
+.operations-hidden .menu-level-2 {
+  margin-left: 12px;
+}
+
+.operations-hidden .menu-level-3 {
+  margin-left: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.operations-hidden button {
+  font-size: 12px;
+  padding: 2px 6px;
+}

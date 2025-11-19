@@ -1,0 +1,10 @@
+{
+  "project": "baseline",
+  "scenarioId": "standard_complete",
+  "pass": true,
+  "error": null,
+  "fieldCount": 200,
+  "actionBarVisible": false,
+  "renderDurationMs": 78,
+  "timestamp": "2025-11-19T07:44:27.528Z"
+}

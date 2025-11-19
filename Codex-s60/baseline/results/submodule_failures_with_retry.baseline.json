@@ -1,0 +1,10 @@
+{
+  "project": "baseline",
+  "scenarioId": "submodule_failures_with_retry",
+  "pass": true,
+  "error": null,
+  "fieldCount": 200,
+  "actionBarVisible": false,
+  "renderDurationMs": 16,
+  "timestamp": "2025-11-19T07:44:27.632Z"
+}
