@@ -1,0 +1,11 @@
+{
+  "total_scenarios": 6,
+  "passed": 2,
+  "failed": 1,
+  "crashed": 2,
+  "avg_load_time_ms": 6350.0,
+  "performance_issues": 1,
+  "responsive_failures": 1,
+  "error_handling_failures": 1,
+  "edge_case_failures": 1
+}

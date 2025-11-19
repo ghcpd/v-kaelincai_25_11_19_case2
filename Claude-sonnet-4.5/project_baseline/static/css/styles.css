@@ -1,0 +1,84 @@
+/* Baseline CSS - Poor UX patterns */
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f5f5f5;
+}
+
+.baseline-container {
+    width: 1200px; /* Fixed width - no responsiveness */
+    margin: 20px auto;
+    background: white;
+    padding: 20px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+h1 {
+    color: #333;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 10px;
+}
+
+/* Hidden actions dropdown - poor discoverability */
+.actions-dropdown {
+    position: relative;
+    display: inline-block;
+    margin-bottom: 20px;
+}
+
+.actions-dropdown button {
+    background-color: #007bff;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.actions-menu {
+    position: absolute;
+    background-color: white;
+    min-width: 200px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    z-index: 1;
+    border: 1px solid #ddd;
+}
+
+.actions-menu a {
+    color: black;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+}
+
+.actions-menu a:hover {
+    background-color: #f1f1f1;
+}
+
+/* Flat, unstructured fields */
+.flat-fields {
+    /* No visual hierarchy */
+}
+
+.field-group {
+    margin-bottom: 30px;
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+.field-group p {
+    margin: 8px 0;
+    line-height: 1.6;
+}
+
+.field-group h3 {
+    color: #555;
+    margin-top: 20px;
+}
+
+/* No skeleton screens */
+/* No loading states */
+/* No error boundaries */
+/* No mobile breakpoints */

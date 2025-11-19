@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Detail - {{ order_id }}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+</head>
+<body>
+    <!-- IMPROVED: Modular, responsive, async-loaded layout -->
+    <div class="improved-container">
+        <!-- Fixed Action Bar - Always Visible -->
+        <div class="action-bar" id="actionBar">
+            <h1>Order: <span id="orderIdDisplay">{{ order_id }}</span></h1>
+            <div class="action-buttons">
+                <button class="action-btn action-btn-danger" onclick="handleAction('cancel')">
+                    <span class="btn-icon">🚫</span> Cancel Order
+                </button>
+                <button class="action-btn action-btn-warning" onclick="handleAction('reship')">
+                    <span class="btn-icon">📦</span> Reship
+                </button>
+                <button class="action-btn action-btn-primary" onclick="handleAction('modify')">
+                    <span class="btn-icon">✏️</span> Modify Address
+                </button>
+                <button class="action-btn action-btn-success" onclick="handleAction('refund')">
+                    <span class="btn-icon">💰</span> Refund
+                </button>
+                <button class="action-btn action-btn-secondary" onclick="handleAction('note')">
+                    <span class="btn-icon">📝</span> Add Note
+                </button>
+            </div>
+        </div>
+
+        <!-- Main Content Grid -->
+        <div class="content-grid" id="contentGrid">
+            
+            <!-- Base Information Card -->
+            <div class="module-card" id="baseInfoCard">
+                <div class="card-header">
+                    <h2>📋 Base Information</h2>
+                    <div class="card-status" id="baseStatus">
+                        <span class="status-loading">Loading...</span>
+                    </div>
+                </div>
+                <div class="card-body" id="baseInfoContent">
+                    <!-- Skeleton Screen -->
+                    <div class="skeleton-loader">
+                        <div class="skeleton-line"></div>
+                        <div class="skeleton-line"></div>
+                        <div class="skeleton-line short"></div>
+                        <div class="skeleton-line"></div>
+                        <div class="skeleton-line short"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Shipping Information Card -->
+            <div class="module-card" id="shippingInfoCard">
+                <div class="card-header">
+                    <h2>🚚 Shipping Information</h2>
+                    <div class="card-status" id="shippingStatus">
+                        <span class="status-loading">Loading...</span>
+                    </div>
+                </div>
+                <div class="card-body" id="shippingInfoContent">
+                    <!-- Skeleton Screen -->
+                    <div class="skeleton-loader">
+                        <div class="skeleton-line"></div>
+                        <div class="skeleton-line short"></div>
+                        <div class="skeleton-line"></div>
+                        <div class="skeleton-line short"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Payment Information Card -->
+            <div class="module-card" id="paymentInfoCard">
+                <div class="card-header">
+                    <h2>💳 Payment Information</h2>
+                    <div class="card-status" id="paymentStatus">
+                        <span class="status-loading">Loading...</span>
+                    </div>
+                </div>
+                <div class="card-body" id="paymentInfoContent">
+                    <!-- Skeleton Screen -->
+                    <div class="skeleton-loader">
+                        <div class="skeleton-line"></div>
+                        <div class="skeleton-line"></div>
+                        <div class="skeleton-line short"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Operation Log Card -->
+            <div class="module-card module-card-wide" id="operationLogCard">
+                <div class="card-header">
+                    <h2>📜 Operation Log</h2>
+                    <div class="card-status" id="operationStatus">
+                        <span class="status-loading">Loading...</span>
+                    </div>
+                </div>
+                <div class="card-body" id="operationLogContent">
+                    <!-- Skeleton Screen -->
+                    <div class="skeleton-loader">
+                        <div class="skeleton-line"></div>
+                        <div class="skeleton-line short"></div>
+                        <div class="skeleton-line"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Items Card -->
+            <div class="module-card module-card-wide" id="itemsCard">
+                <div class="card-header">
+                    <h2>🛍️ Order Items</h2>
+                    <div class="card-status" id="itemsStatus">
+                        <span class="status-loading">Loading...</span>
+                    </div>
+                </div>
+                <div class="card-body" id="itemsContent">
+                    <!-- Skeleton Screen -->
+                    <div class="skeleton-loader">
+                        <div class="skeleton-line"></div>
+                        <div class="skeleton-line short"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hidden data attribute for order ID -->
+    <script>
+        window.ORDER_ID = "{{ order_id }}";
+    </script>
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>

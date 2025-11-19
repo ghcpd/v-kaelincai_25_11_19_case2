@@ -1,0 +1,355 @@
+{
+  "test_scenarios": [
+    {
+      "id": "scenario_1_standard_order",
+      "name": "Standard Complete Order",
+      "description": "Normal order with all modules present",
+      "classification": "normal",
+      "viewport": {
+        "width": 1920,
+        "height": 1080,
+        "device": "desktop"
+      },
+      "input_data": {
+        "order_id": "ORD-2025-001234",
+        "base_info": {
+          "customer_name": "John Doe",
+          "customer_email": "john.doe@example.com",
+          "customer_phone": "+1-555-0123",
+          "order_date": "2025-11-15T10:30:00Z",
+          "order_status": "Processing",
+          "total_amount": 1299.99,
+          "currency": "USD",
+          "payment_method": "Credit Card",
+          "sales_rep": "Alice Johnson"
+        },
+        "shipping_info": {
+          "shipping_address": {
+            "street": "123 Main Street",
+            "city": "San Francisco",
+            "state": "CA",
+            "postal_code": "94102",
+            "country": "USA"
+          },
+          "shipping_method": "Express Delivery",
+          "estimated_delivery": "2025-11-20",
+          "tracking_number": "TRK-9876543210",
+          "carrier": "FedEx"
+        },
+        "payment_info": {
+          "card_type": "Visa",
+          "card_last4": "4242",
+          "billing_address": {
+            "street": "123 Main Street",
+            "city": "San Francisco",
+            "state": "CA",
+            "postal_code": "94102",
+            "country": "USA"
+          },
+          "transaction_id": "TXN-ABC123XYZ",
+          "authorization_code": "AUTH-456789"
+        },
+        "operation_log": [
+          {"timestamp": "2025-11-15T10:30:00Z", "action": "Order Created", "user": "System", "details": "Order initialized"},
+          {"timestamp": "2025-11-15T10:31:00Z", "action": "Payment Verified", "user": "Payment Gateway", "details": "Payment authorized"},
+          {"timestamp": "2025-11-15T10:35:00Z", "action": "Order Confirmed", "user": "Alice Johnson", "details": "Manual confirmation completed"}
+        ],
+        "items": [
+          {"sku": "LAPTOP-001", "name": "Professional Laptop", "quantity": 1, "unit_price": 999.99, "subtotal": 999.99},
+          {"sku": "MOUSE-042", "name": "Wireless Mouse", "quantity": 2, "unit_price": 50.00, "subtotal": 100.00},
+          {"sku": "CABLE-USB-C", "name": "USB-C Cable", "quantity": 5, "unit_price": 20.00, "subtotal": 100.00}
+        ]
+      },
+      "async_delays": {
+        "base_info": 100,
+        "shipping_info": 150,
+        "payment_info": 200,
+        "operation_log": 250
+      },
+      "expected_behavior": {
+        "modules_loaded": ["base_info", "shipping_info", "payment_info", "operation_log"],
+        "action_bar_visible": true,
+        "skeleton_shown_initially": true,
+        "responsive_breakpoint_applied": false,
+        "error_count": 0
+      }
+    },
+    {
+      "id": "scenario_2_large_nested",
+      "name": "Large Deeply Nested Order",
+      "description": "Order with 250+ fields and deep nesting to test performance",
+      "classification": "edge-case-performance",
+      "viewport": {
+        "width": 1920,
+        "height": 1080,
+        "device": "desktop"
+      },
+      "input_data": {
+        "order_id": "ORD-2025-999999",
+        "base_info": {
+          "customer_name": "Enterprise Customer Corp",
+          "customer_email": "procurement@enterprise.com",
+          "customer_phone": "+1-555-9999",
+          "order_date": "2025-11-18T14:22:00Z",
+          "order_status": "Pending Approval",
+          "total_amount": 125000.00,
+          "currency": "USD",
+          "payment_method": "Purchase Order",
+          "sales_rep": "Bob Smith",
+          "custom_fields": {
+            "level_1": {
+              "level_2": {
+                "level_3": {
+                  "level_4": {
+                    "level_5": {
+                      "deep_field_1": "value1",
+                      "deep_field_2": "value2"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "shipping_info": {
+          "shipping_address": {
+            "street": "4500 Enterprise Parkway, Suite 1200",
+            "city": "New York",
+            "state": "NY",
+            "postal_code": "10001",
+            "country": "USA",
+            "additional_info": "Loading dock B, Contact: Mike at ext 5555"
+          },
+          "shipping_method": "Freight",
+          "estimated_delivery": "2025-12-01",
+          "tracking_number": "TRK-BULK-001",
+          "carrier": "Enterprise Logistics"
+        },
+        "payment_info": {
+          "card_type": "Corporate",
+          "po_number": "PO-2025-CORP-8888",
+          "billing_address": {
+            "street": "4500 Enterprise Parkway, Suite 1200",
+            "city": "New York",
+            "state": "NY",
+            "postal_code": "10001",
+            "country": "USA"
+          },
+          "approval_chain": [
+            {"level": 1, "approver": "Jane Doe", "status": "Approved", "timestamp": "2025-11-18T15:00:00Z"},
+            {"level": 2, "approver": "Mike Manager", "status": "Pending", "timestamp": null}
+          ]
+        },
+        "operation_log": [
+          {"timestamp": "2025-11-18T14:22:00Z", "action": "Order Created", "user": "System", "details": "Bulk order initialized"},
+          {"timestamp": "2025-11-18T14:25:00Z", "action": "Level 1 Approval", "user": "Jane Doe", "details": "First approval granted"},
+          {"timestamp": "2025-11-18T14:30:00Z", "action": "Waiting Level 2", "user": "System", "details": "Escalated to manager"}
+        ],
+        "items": []
+      },
+      "async_delays": {
+        "base_info": 800,
+        "shipping_info": 900,
+        "payment_info": 1000,
+        "operation_log": 1100
+      },
+      "expected_behavior": {
+        "modules_loaded": ["base_info", "shipping_info", "payment_info", "operation_log"],
+        "action_bar_visible": true,
+        "skeleton_shown_initially": true,
+        "responsive_breakpoint_applied": false,
+        "error_count": 0,
+        "performance_target_ms": 4000
+      }
+    },
+    {
+      "id": "scenario_3_missing_modules",
+      "name": "Order with Missing Modules",
+      "description": "Order missing payment and shipping data",
+      "classification": "edge-case-missing-data",
+      "viewport": {
+        "width": 1920,
+        "height": 1080,
+        "device": "desktop"
+      },
+      "input_data": {
+        "order_id": "ORD-2025-DRAFT-555",
+        "base_info": {
+          "customer_name": "Jane Smith",
+          "customer_email": "jane.smith@example.com",
+          "order_date": "2025-11-19T08:00:00Z",
+          "order_status": "Draft",
+          "total_amount": 0.00,
+          "currency": "USD"
+        },
+        "shipping_info": null,
+        "payment_info": null,
+        "operation_log": [
+          {"timestamp": "2025-11-19T08:00:00Z", "action": "Draft Created", "user": "Jane Smith", "details": "Order in draft state"}
+        ],
+        "items": []
+      },
+      "async_delays": {
+        "base_info": 100,
+        "shipping_info": 150,
+        "payment_info": 200,
+        "operation_log": 250
+      },
+      "expected_behavior": {
+        "modules_loaded": ["base_info", "operation_log"],
+        "modules_empty": ["shipping_info", "payment_info"],
+        "action_bar_visible": true,
+        "skeleton_shown_initially": true,
+        "error_count": 0
+      }
+    },
+    {
+      "id": "scenario_4_malformed_input",
+      "name": "Malformed UI Input",
+      "description": "Order with wrong types, missing fields, corrupted structures",
+      "classification": "edge-case-malformed",
+      "viewport": {
+        "width": 1920,
+        "height": 1080,
+        "device": "desktop"
+      },
+      "input_data": {
+        "order_id": 12345,
+        "base_info": {
+          "customer_name": ["Not", "A", "String"],
+          "customer_email": 404,
+          "order_date": "invalid-date-format",
+          "order_status": null,
+          "total_amount": "not-a-number"
+        },
+        "shipping_info": "this-should-be-an-object",
+        "payment_info": {
+          "card_type": {"nested": "incorrectly"},
+          "card_last4": 4242
+        },
+        "operation_log": "not-an-array",
+        "items": [
+          {"sku": null, "quantity": "five"}
+        ]
+      },
+      "async_delays": {
+        "base_info": 100,
+        "shipping_info": 150,
+        "payment_info": 200,
+        "operation_log": 250
+      },
+      "expected_behavior": {
+        "graceful_degradation": true,
+        "error_handling_active": true,
+        "partial_render_acceptable": true,
+        "no_crash": true
+      }
+    },
+    {
+      "id": "scenario_5_module_failure",
+      "name": "Submodule Loading Failure",
+      "description": "Simulate timeout or partial response for payment module",
+      "classification": "error-handling",
+      "viewport": {
+        "width": 1920,
+        "height": 1080,
+        "device": "desktop"
+      },
+      "input_data": {
+        "order_id": "ORD-2025-ERROR-777",
+        "base_info": {
+          "customer_name": "Test User",
+          "customer_email": "test@example.com",
+          "order_date": "2025-11-19T09:00:00Z",
+          "order_status": "Processing",
+          "total_amount": 500.00,
+          "currency": "USD"
+        },
+        "shipping_info": {
+          "shipping_address": {
+            "street": "789 Test Ave",
+            "city": "Test City",
+            "state": "TC",
+            "postal_code": "00000",
+            "country": "USA"
+          },
+          "shipping_method": "Standard"
+        },
+        "payment_info": {"_error": "timeout", "_message": "Payment service unavailable"},
+        "operation_log": [
+          {"timestamp": "2025-11-19T09:00:00Z", "action": "Order Created", "user": "System", "details": "Test order"}
+        ],
+        "items": []
+      },
+      "async_delays": {
+        "base_info": 100,
+        "shipping_info": 150,
+        "payment_info": 5000,
+        "operation_log": 250
+      },
+      "expected_behavior": {
+        "modules_loaded": ["base_info", "shipping_info", "operation_log"],
+        "modules_failed": ["payment_info"],
+        "error_banner_visible": true,
+        "retry_button_visible": true,
+        "action_bar_visible": true
+      }
+    },
+    {
+      "id": "scenario_6_mobile_responsive",
+      "name": "Mobile Responsive View",
+      "description": "Test responsive layout on mobile viewport",
+      "classification": "responsiveness",
+      "viewport": {
+        "width": 375,
+        "height": 667,
+        "device": "mobile"
+      },
+      "input_data": {
+        "order_id": "ORD-2025-MOBILE-321",
+        "base_info": {
+          "customer_name": "Mobile User",
+          "customer_email": "mobile@example.com",
+          "order_date": "2025-11-19T10:00:00Z",
+          "order_status": "Shipped",
+          "total_amount": 75.50,
+          "currency": "USD"
+        },
+        "shipping_info": {
+          "shipping_address": {
+            "street": "456 Mobile St",
+            "city": "Mobile City",
+            "state": "MC",
+            "postal_code": "11111",
+            "country": "USA"
+          },
+          "shipping_method": "Standard",
+          "tracking_number": "TRK-MOBILE-123"
+        },
+        "payment_info": {
+          "card_type": "Mastercard",
+          "card_last4": "5555"
+        },
+        "operation_log": [
+          {"timestamp": "2025-11-19T10:00:00Z", "action": "Order Shipped", "user": "System", "details": "Package dispatched"}
+        ],
+        "items": [
+          {"sku": "ITEM-MOBILE", "name": "Mobile Accessory", "quantity": 1, "unit_price": 75.50, "subtotal": 75.50}
+        ]
+      },
+      "async_delays": {
+        "base_info": 100,
+        "shipping_info": 150,
+        "payment_info": 200,
+        "operation_log": 250
+      },
+      "expected_behavior": {
+        "modules_loaded": ["base_info", "shipping_info", "payment_info", "operation_log"],
+        "action_bar_visible": true,
+        "responsive_breakpoint_applied": true,
+        "mobile_layout_active": true,
+        "simplified_view": true
+      }
+    }
+  ]
+}
