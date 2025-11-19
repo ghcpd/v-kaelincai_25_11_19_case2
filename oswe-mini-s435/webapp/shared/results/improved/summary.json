@@ -1,0 +1,377 @@
+[
+  {
+    "id": "normal-040",
+    "success": true,
+    "metrics": {
+      "firstPaintMs": 1364,
+      "durationMs": 1404
+    },
+    "logs": [
+      {
+        "actionBar": true,
+        "cards": [
+          "Base",
+          "Shipping",
+          "Payment",
+          "Operation Log"
+        ]
+      },
+      {
+        "skeletons": 0
+      },
+      {
+        "errorBanners": 0
+      }
+    ],
+    "console": [
+      {
+        "text": "module-loaded Base 2",
+        "type": "log",
+        "location": {
+          "url": "http://localhost:3002/assets/index-3a3f46ee.js",
+          "lineNumber": 31,
+          "columnNumber": 58811
+        }
+      },
+      {
+        "text": "module-loaded Payment 0",
+        "type": "log",
+        "location": {
+          "url": "http://localhost:3002/assets/index-3a3f46ee.js",
+          "lineNumber": 31,
+          "columnNumber": 59017
+        }
+      },
+      {
+        "text": "module-loaded Shipping 0",
+        "type": "log",
+        "location": {
+          "url": "http://localhost:3002/assets/index-3a3f46ee.js",
+          "lineNumber": 31,
+          "columnNumber": 58912
+        }
+      },
+      {
+        "text": "module-loaded Log 0",
+        "type": "log",
+        "location": {
+          "url": "http://localhost:3002/assets/index-3a3f46ee.js",
+          "lineNumber": 31,
+          "columnNumber": 59121
+        }
+      }
+    ]
+  },
+  {
+    "id": "large-deep-041",
+    "success": true,
+    "metrics": {
+      "firstPaintMs": 1347,
+      "durationMs": 1388
+    },
+    "logs": [
+      {
+        "actionBar": true,
+        "cards": [
+          "Base",
+          "Shipping",
+          "Payment",
+          "Operation Log"
+        ]
+      },
+      {
+        "skeletons": 0
+      },
+      {
+        "errorBanners": 0
+      }
+    ],
+    "console": [
+      {
+        "text": "module-loaded Base 1",
+        "type": "log",
+        "location": {
+          "url": "http://localhost:3002/assets/index-3a3f46ee.js",
+          "lineNumber": 31,
+          "columnNumber": 58811
+        }
+      },
+      {
+        "text": "module-loaded Payment 1",
+        "type": "log",
+        "location": {
+          "url": "http://localhost:3002/assets/index-3a3f46ee.js",
+          "lineNumber": 31,
+          "columnNumber": 59017
+        }
+      },
+      {
+        "text": "module-loaded Shipping 1",
+        "type": "log",
+        "location": {
+          "url": "http://localhost:3002/assets/index-3a3f46ee.js",
+          "lineNumber": 31,
+          "columnNumber": 58912
+        }
+      },
+      {
+        "text": "module-loaded Log 1",
+        "type": "log",
+        "location": {
+          "url": "http://localhost:3002/assets/index-3a3f46ee.js",
+          "lineNumber": 31,
+          "columnNumber": 59121
+        }
+      }
+    ]
+  },
+  {
+    "id": "missing-payment-042",
+    "success": true,
+    "metrics": {
+      "firstPaintMs": 1345,
+      "durationMs": 1389
+    },
+    "logs": [
+      {
+        "actionBar": true,
+        "cards": [
+          "Base",
+          "Shipping",
+          "Payment",
+          "Operation Log"
+        ]
+      },
+      {
+        "skeletons": 0
+      },
+      {
+        "errorBanners": 0
+      }
+    ],
+    "console": [
+      {
+        "text": "module-loaded Base 2",
+        "type": "log",
+        "location": {
+          "url": "http://localhost:3002/assets/index-3a3f46ee.js",
+          "lineNumber": 31,
+          "columnNumber": 58811
+        }
+      },
+      {
+        "text": "module-loaded Payment 1",
+        "type": "log",
+        "location": {
+          "url": "http://localhost:3002/assets/index-3a3f46ee.js",
+          "lineNumber": 31,
+          "columnNumber": 59017
+        }
+      },
+      {
+        "text": "module-loaded Shipping 1",
+        "type": "log",
+        "location": {
+          "url": "http://localhost:3002/assets/index-3a3f46ee.js",
+          "lineNumber": 31,
+          "columnNumber": 58912
+        }
+      },
+      {
+        "text": "module-loaded Log 1",
+        "type": "log",
+        "location": {
+          "url": "http://localhost:3002/assets/index-3a3f46ee.js",
+          "lineNumber": 31,
+          "columnNumber": 59121
+        }
+      }
+    ]
+  },
+  {
+    "id": "malformed-043",
+    "success": true,
+    "metrics": {
+      "firstPaintMs": 1353,
+      "durationMs": 1391
+    },
+    "logs": [
+      {
+        "actionBar": true,
+        "cards": [
+          "Base",
+          "Shipping",
+          "Payment",
+          "Operation Log"
+        ]
+      },
+      {
+        "skeletons": 0
+      },
+      {
+        "errorBanners": 1
+      }
+    ],
+    "console": [
+      {
+        "text": "module-loaded Payment 0",
+        "type": "log",
+        "location": {
+          "url": "http://localhost:3002/assets/index-3a3f46ee.js",
+          "lineNumber": 31,
+          "columnNumber": 59017
+        }
+      },
+      {
+        "text": "module-loaded Shipping 0",
+        "type": "log",
+        "location": {
+          "url": "http://localhost:3002/assets/index-3a3f46ee.js",
+          "lineNumber": 31,
+          "columnNumber": 58912
+        }
+      },
+      {
+        "text": "module-loaded Log 1",
+        "type": "log",
+        "location": {
+          "url": "http://localhost:3002/assets/index-3a3f46ee.js",
+          "lineNumber": 31,
+          "columnNumber": 59121
+        }
+      }
+    ]
+  },
+  {
+    "id": "submodule-failure-044",
+    "success": true,
+    "metrics": {
+      "firstPaintMs": 1354,
+      "durationMs": 1435
+    },
+    "logs": [
+      {
+        "actionBar": true,
+        "cards": [
+          "Base",
+          "Shipping",
+          "Payment",
+          "Operation Log"
+        ]
+      },
+      {
+        "skeletons": 0
+      },
+      {
+        "errorBanners": 1
+      },
+      {
+        "shippingErrorBanner": true
+      },
+      {
+        "retryClicked": true
+      }
+    ],
+    "console": [
+      {
+        "text": "module-loaded Base 1",
+        "type": "log",
+        "location": {
+          "url": "http://localhost:3002/assets/index-3a3f46ee.js",
+          "lineNumber": 31,
+          "columnNumber": 58811
+        }
+      },
+      {
+        "text": "module-loaded Payment 1",
+        "type": "log",
+        "location": {
+          "url": "http://localhost:3002/assets/index-3a3f46ee.js",
+          "lineNumber": 31,
+          "columnNumber": 59017
+        }
+      },
+      {
+        "text": "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+        "type": "error",
+        "location": {
+          "url": "http://localhost:3002/api/order/shipping?failShipping=true",
+          "lineNumber": 0,
+          "columnNumber": 0
+        }
+      },
+      {
+        "text": "module-loaded Log 0",
+        "type": "log",
+        "location": {
+          "url": "http://localhost:3002/assets/index-3a3f46ee.js",
+          "lineNumber": 31,
+          "columnNumber": 59121
+        }
+      }
+    ]
+  },
+  {
+    "id": "mobile-045",
+    "success": true,
+    "metrics": {
+      "firstPaintMs": 1359,
+      "durationMs": 1403
+    },
+    "logs": [
+      {
+        "actionBar": true,
+        "cards": [
+          "Base",
+          "Shipping",
+          "Payment",
+          "Operation Log"
+        ]
+      },
+      {
+        "skeletons": 0
+      },
+      {
+        "errorBanners": 0
+      }
+    ],
+    "console": [
+      {
+        "text": "module-loaded Base 1",
+        "type": "log",
+        "location": {
+          "url": "http://localhost:3002/assets/index-3a3f46ee.js",
+          "lineNumber": 31,
+          "columnNumber": 58811
+        }
+      },
+      {
+        "text": "module-loaded Payment 1",
+        "type": "log",
+        "location": {
+          "url": "http://localhost:3002/assets/index-3a3f46ee.js",
+          "lineNumber": 31,
+          "columnNumber": 59017
+        }
+      },
+      {
+        "text": "module-loaded Shipping 1",
+        "type": "log",
+        "location": {
+          "url": "http://localhost:3002/assets/index-3a3f46ee.js",
+          "lineNumber": 31,
+          "columnNumber": 58912
+        }
+      },
+      {
+        "text": "module-loaded Log 1",
+        "type": "log",
+        "location": {
+          "url": "http://localhost:3002/assets/index-3a3f46ee.js",
+          "lineNumber": 31,
+          "columnNumber": 59121
+        }
+      }
+    ]
+  }
+]

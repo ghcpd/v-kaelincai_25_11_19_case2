@@ -1,0 +1,36 @@
+{
+  "id": "mobile-045",
+  "title": "Mobile rendering and collapse behavior",
+  "project": "baseline",
+  "logs": [
+    {
+      "headerExists": true,
+      "fieldCount": 220
+    },
+    {
+      "errorBanners": 0
+    }
+  ],
+  "metrics": {
+    "firstPaintMs": 562,
+    "durationMs": 667
+  },
+  "console": [
+    {
+      "text": "initial-loaded 11",
+      "type": "log",
+      "location": {
+        "url": "http://localhost:3001/assets/index-558bec39.js",
+        "lineNumber": 31,
+        "columnNumber": 57712
+      }
+    }
+  ],
+  "assertions": {
+    "base": true
+  },
+  "expected": {
+    "actionBarVisible": false
+  },
+  "passed": true
+}

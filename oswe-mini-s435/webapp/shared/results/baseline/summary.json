@@ -1,0 +1,170 @@
+[
+  {
+    "id": "normal-040",
+    "success": true,
+    "metrics": {
+      "firstPaintMs": 569,
+      "durationMs": 641
+    },
+    "logs": [
+      {
+        "headerExists": true,
+        "fieldCount": 220
+      },
+      {
+        "errorBanners": 0
+      }
+    ],
+    "console": [
+      {
+        "text": "initial-loaded 19",
+        "type": "log",
+        "location": {
+          "url": "http://localhost:3001/assets/index-558bec39.js",
+          "lineNumber": 31,
+          "columnNumber": 57712
+        }
+      }
+    ]
+  },
+  {
+    "id": "large-deep-041",
+    "success": true,
+    "metrics": {
+      "firstPaintMs": 593,
+      "durationMs": 646
+    },
+    "logs": [
+      {
+        "headerExists": true,
+        "fieldCount": 220
+      },
+      {
+        "errorBanners": 0
+      }
+    ],
+    "console": [
+      {
+        "text": "initial-loaded 24",
+        "type": "log",
+        "location": {
+          "url": "http://localhost:3001/assets/index-558bec39.js",
+          "lineNumber": 31,
+          "columnNumber": 57712
+        }
+      }
+    ]
+  },
+  {
+    "id": "missing-payment-042",
+    "success": true,
+    "metrics": {
+      "firstPaintMs": 559,
+      "durationMs": 654
+    },
+    "logs": [
+      {
+        "headerExists": true,
+        "fieldCount": 220
+      },
+      {
+        "errorBanners": 0
+      }
+    ],
+    "console": [
+      {
+        "text": "initial-loaded 10",
+        "type": "log",
+        "location": {
+          "url": "http://localhost:3001/assets/index-558bec39.js",
+          "lineNumber": 31,
+          "columnNumber": 57712
+        }
+      }
+    ]
+  },
+  {
+    "id": "malformed-043",
+    "success": true,
+    "metrics": {
+      "firstPaintMs": 562,
+      "durationMs": 593
+    },
+    "logs": [
+      {
+        "headerExists": false,
+        "fieldCount": 0
+      },
+      {
+        "errorBanners": 0
+      }
+    ],
+    "console": [
+      {
+        "text": "initial-error Expected property name or '}' in JSON at position 2 (line 1 column 3)",
+        "type": "log",
+        "location": {
+          "url": "http://localhost:3001/assets/index-558bec39.js",
+          "lineNumber": 31,
+          "columnNumber": 57786
+        }
+      }
+    ]
+  },
+  {
+    "id": "submodule-failure-044",
+    "success": true,
+    "metrics": {
+      "firstPaintMs": 574,
+      "durationMs": 678
+    },
+    "logs": [
+      {
+        "headerExists": true,
+        "fieldCount": 220
+      },
+      {
+        "errorBanners": 0
+      }
+    ],
+    "console": [
+      {
+        "text": "initial-loaded 22",
+        "type": "log",
+        "location": {
+          "url": "http://localhost:3001/assets/index-558bec39.js",
+          "lineNumber": 31,
+          "columnNumber": 57712
+        }
+      }
+    ]
+  },
+  {
+    "id": "mobile-045",
+    "success": true,
+    "metrics": {
+      "firstPaintMs": 562,
+      "durationMs": 667
+    },
+    "logs": [
+      {
+        "headerExists": true,
+        "fieldCount": 220
+      },
+      {
+        "errorBanners": 0
+      }
+    ],
+    "console": [
+      {
+        "text": "initial-loaded 11",
+        "type": "log",
+        "location": {
+          "url": "http://localhost:3001/assets/index-558bec39.js",
+          "lineNumber": 31,
+          "columnNumber": 57712
+        }
+      }
+    ]
+  }
+]

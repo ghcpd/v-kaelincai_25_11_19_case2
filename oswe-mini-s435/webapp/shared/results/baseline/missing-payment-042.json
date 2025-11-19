@@ -1,0 +1,39 @@
+{
+  "id": "missing-payment-042",
+  "title": "Missing Payment module",
+  "project": "baseline",
+  "logs": [
+    {
+      "headerExists": true,
+      "fieldCount": 220
+    },
+    {
+      "errorBanners": 0
+    }
+  ],
+  "metrics": {
+    "firstPaintMs": 559,
+    "durationMs": 654
+  },
+  "console": [
+    {
+      "text": "initial-loaded 10",
+      "type": "log",
+      "location": {
+        "url": "http://localhost:3001/assets/index-558bec39.js",
+        "lineNumber": 31,
+        "columnNumber": 57712
+      }
+    }
+  ],
+  "assertions": {
+    "base": true
+  },
+  "expected": {
+    "base": true,
+    "shipping": true,
+    "payment": false,
+    "log": true
+  },
+  "passed": true
+}

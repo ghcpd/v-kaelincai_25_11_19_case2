@@ -1,0 +1,56 @@
+[
+  {
+    "id":"normal-040",
+    "title":"Normal rendering of modules",
+    "description":"All modules present and normal delays",
+    "params": {"delayBase":300,"delayShip":600,"delayPay":500,"delayLog":800, "viewport":{"width":1200,"height":900}, "endpointQuery":"?delay=0"},
+    "expectedBaseline": {"base":true,"shipping":true,"payment":true,"log":true},
+    "expectedImproved": {"base":true,"shipping":true,"payment":true,"log":true},
+    "classification":"normal"
+  },
+  {
+    "id":"large-deep-041",
+    "title":"Large/Deep info set",
+    "description":"Large number of items and long fields - UI should handle without crash",
+    "params": {"delayBase":300,"delayShip":600,"delayPay":500,"delayLog":1200,"viewport":{"width":1200,"height":900}, "endpointQuery":"?large=true"},
+    "expectedBaseline": {"base":true,"shipping":true,"payment":true,"log":true},
+    "expectedImproved": {"base":true,"shipping":true,"payment":true,"log":true},
+    "classification":"edge-case"
+  },
+  {
+    "id":"missing-payment-042",
+    "title":"Missing Payment module",
+    "description":"Payment module absent; page should render and show fallback UI",
+    "params": {"delayBase":300,"delayShip":600,"delayPay":500,"delayLog":800,"viewport":{"width":1024,"height":800}, "endpointQuery":"?missingPayment=true"},
+    "expectedBaseline": {"base":true,"shipping":true,"payment":false,"log":true},
+    "expectedImproved": {"base":true,"shipping":true,"payment":true,"log":true},
+    "classification":"missing-module"
+  },
+  {
+    "id":"malformed-043",
+    "title":"Malformed UI input",
+    "description":"Server returns malformed JSON for one submodule; page should show error banner and allow retry",
+    "params": {"delayBase":1000,"delayShip":2000,"delayPay":1500,"delayLog":1000,"viewport":{"width":1200,"height":900}, "endpointQuery":"?malformed=true"},
+    "expectedBaseline": {"base":false,"shipping":true,"payment":true,"log":true},
+    "expectedImproved": {"base":true,"shipping":true,"payment":true,"log":true, "errorBanners":1},
+    "classification":"malformed"
+  },
+  {
+    "id":"submodule-failure-044",
+    "title":"Submodule failure and retry",
+    "description":"Shipping submodule fails; retry should succeed after toggling failure flag",
+    "params": {"delayBase":100,"delayShip":2000,"delayPay":200,"delayLog":100,"viewport":{"width":1200,"height":900}, "endpointQuery":"?failShipping=true"},
+    "expectedBaseline": {"base":true,"shipping":false,"payment":true,"log":true},
+    "expectedImproved": {"base":true,"shipping":true,"payment":true,"log":true, "shippingErrorBanner":true},
+    "classification":"error-handling"
+  },
+  {
+    "id":"mobile-045",
+    "title":"Mobile rendering and collapse behavior",
+    "description":"Viewport small; expect responsive layout and hidden details; action bar still visible",
+    "params": {"delayBase":300,"delayShip":600,"delayPay":500,"delayLog":800,"viewport":{"width":375,"height":800}, "endpointQuery":"?delay=0"},
+    "expectedBaseline": {"actionBarVisible":false},
+    "expectedImproved": {"actionBarVisible":true},
+    "classification":"responsiveness"
+  }
+]

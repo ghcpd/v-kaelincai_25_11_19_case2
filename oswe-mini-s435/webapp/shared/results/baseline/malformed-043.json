@@ -1,0 +1,39 @@
+{
+  "id": "malformed-043",
+  "title": "Malformed UI input",
+  "project": "baseline",
+  "logs": [
+    {
+      "headerExists": false,
+      "fieldCount": 0
+    },
+    {
+      "errorBanners": 0
+    }
+  ],
+  "metrics": {
+    "firstPaintMs": 562,
+    "durationMs": 593
+  },
+  "console": [
+    {
+      "text": "initial-error Expected property name or '}' in JSON at position 2 (line 1 column 3)",
+      "type": "log",
+      "location": {
+        "url": "http://localhost:3001/assets/index-558bec39.js",
+        "lineNumber": 31,
+        "columnNumber": 57786
+      }
+    }
+  ],
+  "assertions": {
+    "base": false
+  },
+  "expected": {
+    "base": false,
+    "shipping": true,
+    "payment": true,
+    "log": true
+  },
+  "passed": true
+}

@@ -1,0 +1,75 @@
+{
+  "id": "mobile-045",
+  "title": "Mobile rendering and collapse behavior",
+  "project": "improved",
+  "logs": [
+    {
+      "actionBar": true,
+      "cards": [
+        "Base",
+        "Shipping",
+        "Payment",
+        "Operation Log"
+      ]
+    },
+    {
+      "skeletons": 0
+    },
+    {
+      "errorBanners": 0
+    }
+  ],
+  "metrics": {
+    "firstPaintMs": 1359,
+    "durationMs": 1403
+  },
+  "console": [
+    {
+      "text": "module-loaded Base 1",
+      "type": "log",
+      "location": {
+        "url": "http://localhost:3002/assets/index-3a3f46ee.js",
+        "lineNumber": 31,
+        "columnNumber": 58811
+      }
+    },
+    {
+      "text": "module-loaded Payment 1",
+      "type": "log",
+      "location": {
+        "url": "http://localhost:3002/assets/index-3a3f46ee.js",
+        "lineNumber": 31,
+        "columnNumber": 59017
+      }
+    },
+    {
+      "text": "module-loaded Shipping 1",
+      "type": "log",
+      "location": {
+        "url": "http://localhost:3002/assets/index-3a3f46ee.js",
+        "lineNumber": 31,
+        "columnNumber": 58912
+      }
+    },
+    {
+      "text": "module-loaded Log 1",
+      "type": "log",
+      "location": {
+        "url": "http://localhost:3002/assets/index-3a3f46ee.js",
+        "lineNumber": 31,
+        "columnNumber": 59121
+      }
+    }
+  ],
+  "assertions": {
+    "base": true,
+    "shipping": true,
+    "payment": true,
+    "log": true,
+    "actionBarVisible": true
+  },
+  "expected": {
+    "actionBarVisible": true
+  },
+  "passed": true
+}

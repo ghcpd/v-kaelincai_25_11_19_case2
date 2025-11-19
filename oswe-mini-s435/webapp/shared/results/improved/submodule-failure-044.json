@@ -1,0 +1,84 @@
+{
+  "id": "submodule-failure-044",
+  "title": "Submodule failure and retry",
+  "project": "improved",
+  "logs": [
+    {
+      "actionBar": true,
+      "cards": [
+        "Base",
+        "Shipping",
+        "Payment",
+        "Operation Log"
+      ]
+    },
+    {
+      "skeletons": 0
+    },
+    {
+      "errorBanners": 1
+    },
+    {
+      "shippingErrorBanner": true
+    },
+    {
+      "retryClicked": true
+    }
+  ],
+  "metrics": {
+    "firstPaintMs": 1354,
+    "durationMs": 1435
+  },
+  "console": [
+    {
+      "text": "module-loaded Base 1",
+      "type": "log",
+      "location": {
+        "url": "http://localhost:3002/assets/index-3a3f46ee.js",
+        "lineNumber": 31,
+        "columnNumber": 58811
+      }
+    },
+    {
+      "text": "module-loaded Payment 1",
+      "type": "log",
+      "location": {
+        "url": "http://localhost:3002/assets/index-3a3f46ee.js",
+        "lineNumber": 31,
+        "columnNumber": 59017
+      }
+    },
+    {
+      "text": "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+      "type": "error",
+      "location": {
+        "url": "http://localhost:3002/api/order/shipping?failShipping=true",
+        "lineNumber": 0,
+        "columnNumber": 0
+      }
+    },
+    {
+      "text": "module-loaded Log 0",
+      "type": "log",
+      "location": {
+        "url": "http://localhost:3002/assets/index-3a3f46ee.js",
+        "lineNumber": 31,
+        "columnNumber": 59121
+      }
+    }
+  ],
+  "assertions": {
+    "base": true,
+    "shipping": true,
+    "payment": true,
+    "log": true
+  },
+  "expected": {
+    "base": true,
+    "shipping": true,
+    "payment": true,
+    "log": true,
+    "shippingErrorBanner": true
+  },
+  "passed": true
+}
