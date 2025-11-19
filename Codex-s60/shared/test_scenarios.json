@@ -1,0 +1,244 @@
+[
+  {
+    "id": "standard_complete",
+    "description": "Standard complete order with all modules present and typical data volumes.",
+    "category": "normal",
+    "data": {
+      "orderId": "ORD-10001",
+      "status": "Processing",
+      "customer": {"name": "Alice Smith", "email": "alice@example.com"},
+      "base": {
+        "orderDate": "2025-11-15T10:30:00Z",
+        "channel": "Web",
+        "priority": "Standard",
+        "items": [
+          {"sku": "SKU-001", "name": "Widget A", "qty": 2, "price": 19.99},
+          {"sku": "SKU-002", "name": "Gadget B", "qty": 1, "price": 49.99}
+        ]
+      },
+      "shipping": {
+        "address": {
+          "line1": "123 Main St",
+          "city": "Metropolis",
+          "state": "CA",
+          "zip": "90001",
+          "country": "USA"
+        },
+        "method": "Ground",
+        "tracking": "TRACK123",
+        "eta": "2025-11-20"
+      },
+      "payment": {
+        "method": "Credit Card",
+        "amount": 89.97,
+        "currency": "USD",
+        "last4": "4242",
+        "authCode": "AUTH123"
+      },
+      "operationLog": [
+        {"timestamp": "2025-11-15T10:31:00Z", "actor": "system", "action": "Order created"},
+        {"timestamp": "2025-11-15T10:32:00Z", "actor": "fraud-service", "action": "Fraud check passed"}
+      ]
+    },
+    "params": {
+      "viewport": {"width": 1280, "height": 720},
+      "asyncDelaysMs": {"shipping": 300, "payment": 400, "operationLog": 200},
+      "simulateErrors": {}
+    },
+    "expected": {
+      "modulesPresent": ["base", "shipping", "payment", "operationLog"],
+      "actionBarVisible": true,
+      "initialSkeleton": true,
+      "responsiveMode": "desktop",
+      "errors": []
+    }
+  },
+  {
+    "id": "large_deep_nested",
+    "description": "Very large dataset with deeply nested custom fields and long operation logs.",
+    "category": "edge-case",
+    "data": {
+      "orderId": "ORD-20002",
+      "status": "Pending",
+      "customer": {"name": "Big Corp", "email": "ops@bigcorp.com"},
+      "base": {
+        "orderDate": "2025-10-01T08:00:00Z",
+        "channel": "EDI",
+        "priority": "High",
+        "items": [
+          {"sku": "SKU-BULK-001", "name": "Bulk Items", "qty": 500, "price": 5.25}
+        ],
+        "custom": {
+          "dimensions": {"length": 10, "width": 5, "height": 3},
+          "compliance": {
+            "certifications": ["ISO9001", "ISO27001", "SOC2"],
+            "audits": [
+              {"year": 2023, "passed": true},
+              {"year": 2024, "passed": true}
+            ]
+          },
+          "notes": ["Nested note 1", "Nested note 2", "Nested note 3", "Nested note 4", "Nested note 5"]
+        }
+      },
+      "shipping": {
+        "address": {
+          "line1": "500 Industrial Way",
+          "city": "Gotham",
+          "state": "NJ",
+          "zip": "07097",
+          "country": "USA"
+        },
+        "method": "Freight",
+        "tracking": "TRACK999",
+        "eta": "2025-12-01",
+        "custom": {
+          "dock": {"bay": "B12", "instructions": "Call ahead"},
+          "insurance": {"insured": true, "value": 50000}
+        }
+      },
+      "payment": {
+        "method": "Wire",
+        "amount": 2625.0,
+        "currency": "USD",
+        "terms": "Net 45",
+        "custom": {
+          "bank": {"swift": "ABCDEF12", "iban": "US00ABC123456"}
+        }
+      },
+      "operationLog": [
+        {"timestamp": "2025-10-01T08:00:00Z", "actor": "system", "action": "Log entry 0"},
+        {"timestamp": "2025-10-01T08:01:00Z", "actor": "system", "action": "Log entry 1"},
+        {"timestamp": "2025-10-01T08:02:00Z", "actor": "system", "action": "Log entry 2"},
+        {"timestamp": "2025-10-01T08:03:00Z", "actor": "system", "action": "Log entry 3"},
+        {"timestamp": "2025-10-01T08:04:00Z", "actor": "system", "action": "Log entry 4"},
+        {"timestamp": "2025-10-01T08:05:00Z", "actor": "system", "action": "Log entry 5"},
+        {"timestamp": "2025-10-01T08:06:00Z", "actor": "system", "action": "Log entry 6"},
+        {"timestamp": "2025-10-01T08:07:00Z", "actor": "system", "action": "Log entry 7"},
+        {"timestamp": "2025-10-01T08:08:00Z", "actor": "system", "action": "Log entry 8"},
+        {"timestamp": "2025-10-01T08:09:00Z", "actor": "system", "action": "Log entry 9"}
+      ]
+    },
+    "params": {
+      "viewport": {"width": 1440, "height": 900},
+      "asyncDelaysMs": {"shipping": 200, "payment": 200, "operationLog": 200},
+      "simulateErrors": {}
+    },
+    "expected": {
+      "modulesPresent": ["base", "shipping", "payment", "operationLog"],
+      "actionBarVisible": true,
+      "initialSkeleton": true,
+      "responsiveMode": "desktop",
+      "errors": []
+    }
+  },
+  {
+    "id": "missing_payment_module",
+    "description": "Missing payment data to validate graceful fallback and messaging.",
+    "category": "error-handling",
+    "data": {
+      "orderId": "ORD-30003",
+      "status": "Shipped",
+      "customer": {"name": "Charlie", "email": "charlie@example.com"},
+      "base": {"orderDate": "2025-09-10T12:00:00Z", "channel": "Store", "priority": "Standard", "items": []},
+      "shipping": {
+        "address": {"line1": "1 Ocean Ave", "city": "Bay City", "state": "WA", "zip": "98101", "country": "USA"},
+        "method": "Express",
+        "tracking": "EXP123",
+        "eta": "2025-09-12"
+      },
+      "operationLog": []
+    },
+    "params": {
+      "viewport": {"width": 1024, "height": 768},
+      "asyncDelaysMs": {"shipping": 200, "payment": 0, "operationLog": 200},
+      "simulateErrors": {}
+    },
+    "expected": {
+      "modulesPresent": ["base", "shipping", "operationLog"],
+      "missingModules": ["payment"],
+      "actionBarVisible": true,
+      "initialSkeleton": true,
+      "responsiveMode": "desktop",
+      "errors": ["payment"]
+    }
+  },
+  {
+    "id": "malformed_inputs",
+    "description": "Malformed UI inputs with wrong types and corrupted structures.",
+    "category": "edge-case",
+    "data": {
+      "orderId": 12345,
+      "status": null,
+      "customer": "not-an-object",
+      "base": "broken",
+      "shipping": {"address": null},
+      "payment": {"method": 999, "amount": "NaN"},
+      "operationLog": "invalid"
+    },
+    "params": {
+      "viewport": {"width": 1280, "height": 720},
+      "asyncDelaysMs": {"shipping": 100, "payment": 100, "operationLog": 100},
+      "simulateErrors": {}
+    },
+    "expected": {
+      "modulesPresent": ["base", "shipping", "payment", "operationLog"],
+      "actionBarVisible": true,
+      "initialSkeleton": true,
+      "responsiveMode": "desktop",
+      "errors": ["base", "shipping", "payment", "operationLog"]
+    }
+  },
+  {
+    "id": "submodule_failures_with_retry",
+    "description": "Simulated submodule timeouts/failures and retry handling.",
+    "category": "error-handling",
+    "data": {
+      "orderId": "ORD-50005",
+      "status": "On Hold",
+      "customer": {"name": "Dana", "email": "dana@example.com"},
+      "base": {"orderDate": "2025-08-01T09:00:00Z", "channel": "API", "priority": "High", "items": []},
+      "shipping": {},
+      "payment": {},
+      "operationLog": []
+    },
+    "params": {
+      "viewport": {"width": 1366, "height": 768},
+      "asyncDelaysMs": {"shipping": 500, "payment": 500, "operationLog": 500},
+      "simulateErrors": {"shipping": "timeout", "payment": "timeout"}
+    },
+    "expected": {
+      "modulesPresent": ["base", "shipping", "payment", "operationLog"],
+      "actionBarVisible": true,
+      "initialSkeleton": true,
+      "responsiveMode": "desktop",
+      "errors": ["shipping", "payment"],
+      "retryAvailable": true
+    }
+  },
+  {
+    "id": "mobile_view",
+    "description": "Mobile viewport rendering with simplified layout and collapse behavior.",
+    "category": "responsiveness",
+    "data": {
+      "orderId": "ORD-60006",
+      "status": "Delivered",
+      "customer": {"name": "Eve", "email": "eve@example.com"},
+      "base": {"orderDate": "2025-07-01T07:00:00Z", "channel": "App", "priority": "Standard", "items": []},
+      "shipping": {"address": {"line1": "7 Green Ln", "city": "Springfield", "state": "IL", "zip": "62701", "country": "USA"}},
+      "payment": {"method": "Apple Pay", "amount": 29.99, "currency": "USD"},
+      "operationLog": []
+    },
+    "params": {
+      "viewport": {"width": 375, "height": 812},
+      "asyncDelaysMs": {"shipping": 100, "payment": 100, "operationLog": 100},
+      "simulateErrors": {}
+    },
+    "expected": {
+      "modulesPresent": ["base", "shipping", "payment", "operationLog"],
+      "actionBarVisible": true,
+      "initialSkeleton": true,
+      "responsiveMode": "mobile",
+      "errors": []
+    }
+  }
+]

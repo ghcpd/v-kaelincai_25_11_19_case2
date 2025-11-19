@@ -1,0 +1,10 @@
+{
+  "project": "baseline",
+  "scenarioId": "mobile_view",
+  "pass": true,
+  "error": null,
+  "fieldCount": 200,
+  "actionBarVisible": false,
+  "renderDurationMs": 15,
+  "timestamp": "2025-11-19T07:44:27.656Z"
+}

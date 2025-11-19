@@ -1,0 +1,17 @@
+{
+  "project": "improved",
+  "scenarioId": "submodule_failures_with_retry",
+  "pass": true,
+  "renderDurationMs": 3,
+  "fullLoadDurationMs": 3,
+  "moduleStatuses": {
+    "shipping": "loaded-after-retry",
+    "payment": "loaded-after-retry",
+    "operationLog": "loaded",
+    "retryDurationMs": 554
+  },
+  "actionBarVisible": true,
+  "responsiveMode": "desktop",
+  "errors": [],
+  "timestamp": "2025-11-19T07:44:36.873Z"
+}

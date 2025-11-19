@@ -1,0 +1,48 @@
+# Node dependencies and build artifacts
+node_modules/
+dist/
+build/
+.vite/
+coverage/
+*.log
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+.venv/
+venv/
+
+# Environment & secrets
+.env
+.env.*
+*.env
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Test coverage reports
+*.lcov
+*.coverage
+
+# Docker / packaging
+*.tar
+
+# Project-specific transient logs (keep results JSONs for reporting)
+baseline/logs/
+improved/logs/
+
+# If large raw artifacts appear later, uncomment patterns below
+# results/**/*.tmp
+# results/**/*.raw
+
+# Ignore temporary scratch or backup files
+*~
+*.swp
+*.bak
+
+# Allow result JSONs and comparison reports to be tracked (no ignore rule needed)

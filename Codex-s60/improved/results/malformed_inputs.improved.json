@@ -1,0 +1,16 @@
+{
+  "project": "improved",
+  "scenarioId": "malformed_inputs",
+  "pass": true,
+  "renderDurationMs": 3,
+  "fullLoadDurationMs": 137,
+  "moduleStatuses": {
+    "shipping": "loaded",
+    "payment": "loaded",
+    "operationLog": "loaded"
+  },
+  "actionBarVisible": true,
+  "responsiveMode": "desktop",
+  "errors": [],
+  "timestamp": "2025-11-19T07:44:35.724Z"
+}

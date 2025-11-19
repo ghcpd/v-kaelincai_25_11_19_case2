@@ -1,0 +1,15 @@
+{
+  "project": "improved",
+  "scenarioId": "missing_payment_module",
+  "pass": true,
+  "renderDurationMs": 4,
+  "fullLoadDurationMs": 241,
+  "moduleStatuses": {
+    "shipping": "loaded",
+    "operationLog": "loaded"
+  },
+  "actionBarVisible": true,
+  "responsiveMode": "desktop",
+  "errors": [],
+  "timestamp": "2025-11-19T07:44:35.582Z"
+}
