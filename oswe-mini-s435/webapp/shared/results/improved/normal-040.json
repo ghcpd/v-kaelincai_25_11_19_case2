@@ -1,0 +1,77 @@
+{
+  "id": "normal-040",
+  "title": "Normal rendering of modules",
+  "project": "improved",
+  "logs": [
+    {
+      "actionBar": true,
+      "cards": [
+        "Base",
+        "Shipping",
+        "Payment",
+        "Operation Log"
+      ]
+    },
+    {
+      "skeletons": 0
+    },
+    {
+      "errorBanners": 0
+    }
+  ],
+  "metrics": {
+    "firstPaintMs": 1364,
+    "durationMs": 1404
+  },
+  "console": [
+    {
+      "text": "module-loaded Base 2",
+      "type": "log",
+      "location": {
+        "url": "http://localhost:3002/assets/index-3a3f46ee.js",
+        "lineNumber": 31,
+        "columnNumber": 58811
+      }
+    },
+    {
+      "text": "module-loaded Payment 0",
+      "type": "log",
+      "location": {
+        "url": "http://localhost:3002/assets/index-3a3f46ee.js",
+        "lineNumber": 31,
+        "columnNumber": 59017
+      }
+    },
+    {
+      "text": "module-loaded Shipping 0",
+      "type": "log",
+      "location": {
+        "url": "http://localhost:3002/assets/index-3a3f46ee.js",
+        "lineNumber": 31,
+        "columnNumber": 58912
+      }
+    },
+    {
+      "text": "module-loaded Log 0",
+      "type": "log",
+      "location": {
+        "url": "http://localhost:3002/assets/index-3a3f46ee.js",
+        "lineNumber": 31,
+        "columnNumber": 59121
+      }
+    }
+  ],
+  "assertions": {
+    "base": true,
+    "shipping": true,
+    "payment": true,
+    "log": true
+  },
+  "expected": {
+    "base": true,
+    "shipping": true,
+    "payment": true,
+    "log": true
+  },
+  "passed": true
+}

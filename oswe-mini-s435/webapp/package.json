@@ -1,0 +1,16 @@
+{
+  "name": "oms-eval",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "install-all": "npm --prefix baseline install && npm --prefix improved install",
+    "build-all": "npm --prefix baseline run build && npm --prefix improved run build",
+    "start-baseline": "node baseline/server.js",
+    "start-improved": "node improved/server.js",
+    "test-baseline": "node shared/run_tests.js baseline",
+    "test-improved": "node shared/run_tests.js improved"
+  },
+  "devDependencies": {
+    "playwright": "1.44.0"
+  }
+}

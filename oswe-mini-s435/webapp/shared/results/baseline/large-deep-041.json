@@ -1,0 +1,39 @@
+{
+  "id": "large-deep-041",
+  "title": "Large/Deep info set",
+  "project": "baseline",
+  "logs": [
+    {
+      "headerExists": true,
+      "fieldCount": 220
+    },
+    {
+      "errorBanners": 0
+    }
+  ],
+  "metrics": {
+    "firstPaintMs": 593,
+    "durationMs": 646
+  },
+  "console": [
+    {
+      "text": "initial-loaded 24",
+      "type": "log",
+      "location": {
+        "url": "http://localhost:3001/assets/index-558bec39.js",
+        "lineNumber": 31,
+        "columnNumber": 57712
+      }
+    }
+  ],
+  "assertions": {
+    "base": true
+  },
+  "expected": {
+    "base": true,
+    "shipping": true,
+    "payment": true,
+    "log": true
+  },
+  "passed": true
+}

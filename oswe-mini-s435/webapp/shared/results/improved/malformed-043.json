@@ -1,0 +1,69 @@
+{
+  "id": "malformed-043",
+  "title": "Malformed UI input",
+  "project": "improved",
+  "logs": [
+    {
+      "actionBar": true,
+      "cards": [
+        "Base",
+        "Shipping",
+        "Payment",
+        "Operation Log"
+      ]
+    },
+    {
+      "skeletons": 0
+    },
+    {
+      "errorBanners": 1
+    }
+  ],
+  "metrics": {
+    "firstPaintMs": 1353,
+    "durationMs": 1391
+  },
+  "console": [
+    {
+      "text": "module-loaded Payment 0",
+      "type": "log",
+      "location": {
+        "url": "http://localhost:3002/assets/index-3a3f46ee.js",
+        "lineNumber": 31,
+        "columnNumber": 59017
+      }
+    },
+    {
+      "text": "module-loaded Shipping 0",
+      "type": "log",
+      "location": {
+        "url": "http://localhost:3002/assets/index-3a3f46ee.js",
+        "lineNumber": 31,
+        "columnNumber": 58912
+      }
+    },
+    {
+      "text": "module-loaded Log 1",
+      "type": "log",
+      "location": {
+        "url": "http://localhost:3002/assets/index-3a3f46ee.js",
+        "lineNumber": 31,
+        "columnNumber": 59121
+      }
+    }
+  ],
+  "assertions": {
+    "base": true,
+    "shipping": true,
+    "payment": true,
+    "log": true
+  },
+  "expected": {
+    "base": true,
+    "shipping": true,
+    "payment": true,
+    "log": true,
+    "errorBanners": 1
+  },
+  "passed": true
+}

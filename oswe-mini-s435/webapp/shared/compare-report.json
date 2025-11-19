@@ -1,0 +1,20 @@
+{
+  "metrics": {
+    "baseline": {
+      "scenarios": 6,
+      "avgDuration": 587.3333333333334,
+      "avgFirstPaint": 553.3333333333334
+    },
+    "improved": {
+      "scenarios": 6,
+      "avgDuration": 1408.1666666666667,
+      "avgFirstPaint": 1358,
+      "moduleLoadAvg": 0.6818181818181818
+    }
+  },
+  "comparison": {
+    "durationImprovement": -820.8333333333334,
+    "firstPaintImprovement": -804.6666666666666,
+    "moduleLoadAvg": 0.6818181818181818
+  }
+}
