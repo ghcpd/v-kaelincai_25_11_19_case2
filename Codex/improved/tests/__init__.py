@@ -1,0 +1,2 @@
+"""Improved test package."""
+

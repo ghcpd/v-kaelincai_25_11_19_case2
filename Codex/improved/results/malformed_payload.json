@@ -1,0 +1,224 @@
+{
+  "status": "passed",
+  "metrics": {
+    "layout_style": "card_modular",
+    "module_count": 4,
+    "fixed_action_bar": true,
+    "action_exposure_score": 0.92,
+    "async_strategy": "staggered",
+    "has_skeletons": true,
+    "supports_mobile": true,
+    "responsive_variant": "desktop",
+    "error_strategy": "banner_retry",
+    "first_paint_ms": 1500,
+    "dom_depth": 4,
+    "retry_available": true,
+    "performance_band": "fast",
+    "module_sequence": [
+      "ActionBar",
+      "Base",
+      "Shipping",
+      "Payment",
+      "OperationLog"
+    ],
+    "cache_hits": 2,
+    "edge_case_ready": true
+  },
+  "mismatches": {},
+  "ui_tree": {
+    "type": "card_modular",
+    "columns": 1,
+    "modules": [
+      {
+        "component": "Card",
+        "props": {
+          "title": "Base",
+          "layout": "two-column",
+          "body": [
+            {
+              "label": "Order ID",
+              "value": "404"
+            },
+            {
+              "label": "Status",
+              "value": "{'unexpected': 'object'}"
+            },
+            {
+              "label": "Customer",
+              "value": "Unknown Customer"
+            },
+            {
+              "label": "Tier",
+              "value": "Standard"
+            }
+          ],
+          "badges": [
+            "{'unexpected': 'object'}"
+          ],
+          "accessibility": {
+            "role": "region",
+            "aria-label": "Base details"
+          }
+        }
+      },
+      {
+        "component": "CollapsibleCard",
+        "props": {
+          "title": "Shipping",
+          "collapsed": false,
+          "etaDays": null,
+          "content": [
+            {
+              "label": "Method",
+              "value": "Unassigned"
+            },
+            {
+              "label": "Address",
+              "value": ""
+            },
+            {
+              "label": "Warehouse",
+              "value": ""
+            },
+            {
+              "label": "Contact",
+              "value": "Unknown Customer"
+            }
+          ],
+          "edgeCases": false
+        }
+      },
+      {
+        "component": "Card",
+        "props": {
+          "title": "Payment",
+          "layout": "vertical",
+          "body": [
+            {
+              "label": "Method",
+              "value": null
+            },
+            {
+              "label": "Amount",
+              "value": "0.00"
+            },
+            {
+              "label": "Verified",
+              "value": "No"
+            },
+            {
+              "label": "Customer",
+              "value": "Unknown Customer"
+            }
+          ]
+        }
+      },
+      {
+        "component": "Accordion",
+        "props": {
+          "title": "Operation Log",
+          "entries": [],
+          "emptyState": "No activity recorded."
+        }
+      }
+    ],
+    "action_bar": {
+      "component": "FixedActionBar",
+      "props": {
+        "fixed": true,
+        "position": "top",
+        "visible": true,
+        "actions": [
+          {
+            "id": "cancel",
+            "label": "Cancel Order",
+            "severity": "high",
+            "ariaLabel": "Cancel current order"
+          },
+          {
+            "id": "reship",
+            "label": "Reship",
+            "severity": "medium",
+            "ariaLabel": "Trigger reshipment"
+          },
+          {
+            "id": "modify-address",
+            "label": "Modify Address",
+            "severity": "medium",
+            "ariaLabel": "Edit shipping address"
+          }
+        ],
+        "status": "{'unexpected': 'object'}"
+      }
+    },
+    "viewport": "desktop"
+  },
+  "loading_trace": [
+    {
+      "event": "skeleton",
+      "module": "ActionBar",
+      "placeholder": "bar",
+      "ts": 0
+    },
+    {
+      "event": "skeleton",
+      "module": "Base",
+      "placeholder": "card",
+      "ts": 0
+    },
+    {
+      "event": "skeleton",
+      "module": "Shipping",
+      "placeholder": "card",
+      "ts": 0
+    },
+    {
+      "event": "skeleton",
+      "module": "Payment",
+      "placeholder": "card",
+      "ts": 0
+    },
+    {
+      "event": "skeleton",
+      "module": "OperationLog",
+      "placeholder": "accordion",
+      "ts": 0
+    },
+    {
+      "event": "loaded",
+      "module": "ActionBar",
+      "ts": 40,
+      "status": "ok",
+      "from_cache": false
+    },
+    {
+      "event": "loaded",
+      "module": "Base",
+      "ts": 90,
+      "status": "ok",
+      "from_cache": false
+    },
+    {
+      "event": "loaded",
+      "module": "Shipping",
+      "ts": 190,
+      "status": "ok",
+      "from_cache": true
+    },
+    {
+      "event": "loaded",
+      "module": "Payment",
+      "ts": 230,
+      "status": "ok",
+      "from_cache": true
+    },
+    {
+      "event": "loaded",
+      "module": "OperationLog",
+      "ts": 310,
+      "status": "ok",
+      "from_cache": false
+    }
+  ],
+  "timestamp": "2025-11-19T06:29:51.472534Z"
+}

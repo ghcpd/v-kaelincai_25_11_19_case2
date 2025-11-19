@@ -1,0 +1,874 @@
+[
+  {
+    "id": "standard_complete",
+    "description": "Complete order with healthy modules and operations.",
+    "classification": "normal",
+    "data": {
+      "order_id": "ORD-1000",
+      "status": "ReadyToShip",
+      "customer": {
+        "name": "Ari Kline",
+        "tier": "Gold",
+        "contact": {
+          "email": "ari@example.com",
+          "phone": "+1-202-555-0147"
+        }
+      },
+      "shipping": {
+        "method": "NextDay",
+        "address": {
+          "line1": "25 Harbor Rd",
+          "city": "Seattle",
+          "state": "WA",
+          "postal_code": "98101",
+          "country": "USA"
+        },
+        "eta_days": 1,
+        "warehouse": "SEA-05"
+      },
+      "payment": {
+        "method": "CreditCard",
+        "amount": 425.35,
+        "currency": "USD",
+        "verified": true,
+        "last4": "7788"
+      },
+      "items": [
+        {
+          "sku": "JKT-332",
+          "qty": 1,
+          "price": 320.0
+        },
+        {
+          "sku": "BAG-900",
+          "qty": 2,
+          "price": 52.0
+        }
+      ],
+      "audit_log": [
+        {
+          "ts": "2024-01-08T09:25:00Z",
+          "actor": "ops-automation",
+          "action": "order_validated"
+        },
+        {
+          "ts": "2024-01-08T09:27:12Z",
+          "actor": "ava-fulfillment",
+          "action": "label_generated"
+        }
+      ],
+      "operations": [
+        {
+          "name": "Cancel Order",
+          "path": [
+            "Order",
+            "Danger",
+            "Cancel"
+          ]
+        },
+        {
+          "name": "Reship",
+          "path": [
+            "Order",
+            "More",
+            "Fulfillment",
+            "Reship"
+          ]
+        },
+        {
+          "name": "Modify Address",
+          "path": [
+            "Order",
+            "More",
+            "Address",
+            "Edit"
+          ]
+        }
+      ],
+      "flat_payload_seed": 5
+    },
+    "parameters": {
+      "viewport": "desktop",
+      "device": "desktop",
+      "async_delays_ms": {
+        "Base": 80,
+        "Shipping": 200,
+        "Payment": 260,
+        "OperationLog": 320
+      },
+      "simulate_errors": {},
+      "max_module_columns": 2
+    },
+    "expectations": {
+      "baseline": {
+        "layout_style": "monolithic_flat",
+        "module_count": 1,
+        "fixed_action_bar": false,
+        "action_exposure_score": 0.28,
+        "async_strategy": "none",
+        "has_skeletons": false,
+        "supports_mobile": false,
+        "responsive_variant": "desktop_only",
+        "error_strategy": "silent",
+        "first_paint_ms": 4300,
+        "dom_depth": 9,
+        "retry_available": false,
+        "performance_band": "slow",
+        "module_sequence": [
+          "monolith"
+        ],
+        "cache_hits": 0,
+        "edge_case_ready": false
+      },
+      "improved": {
+        "layout_style": "card_modular",
+        "module_count": 4,
+        "fixed_action_bar": true,
+        "action_exposure_score": 0.92,
+        "async_strategy": "staggered",
+        "has_skeletons": true,
+        "supports_mobile": true,
+        "responsive_variant": "desktop",
+        "error_strategy": "banner_retry",
+        "first_paint_ms": 1350,
+        "dom_depth": 4,
+        "retry_available": true,
+        "performance_band": "fast",
+        "module_sequence": [
+          "ActionBar",
+          "Base",
+          "Shipping",
+          "Payment",
+          "OperationLog"
+        ],
+        "cache_hits": 2,
+        "edge_case_ready": true
+      }
+    }
+  },
+  {
+    "id": "deep_nested_operations",
+    "description": "Oversized payload with extremely nested actions and many items.",
+    "classification": "edge-case",
+    "data": {
+      "order_id": "ORD-1001",
+      "status": "ReadyToShip",
+      "customer": {
+        "name": "Ari Kline",
+        "tier": "Gold",
+        "contact": {
+          "email": "ari@example.com",
+          "phone": "+1-202-555-0147"
+        }
+      },
+      "shipping": {
+        "method": "NextDay",
+        "address": {
+          "line1": "25 Harbor Rd",
+          "city": "Seattle",
+          "state": "WA",
+          "postal_code": "98101",
+          "country": "USA"
+        },
+        "eta_days": 1,
+        "warehouse": "SEA-05"
+      },
+      "payment": {
+        "method": "CreditCard",
+        "amount": 425.35,
+        "currency": "USD",
+        "verified": true,
+        "last4": "7788"
+      },
+      "items": [
+        {
+          "sku": "SKU-0",
+          "qty": 1,
+          "price": 15.5
+        },
+        {
+          "sku": "SKU-1",
+          "qty": 2,
+          "price": 16.5
+        },
+        {
+          "sku": "SKU-2",
+          "qty": 3,
+          "price": 17.5
+        },
+        {
+          "sku": "SKU-3",
+          "qty": 1,
+          "price": 18.5
+        },
+        {
+          "sku": "SKU-4",
+          "qty": 2,
+          "price": 19.5
+        },
+        {
+          "sku": "SKU-5",
+          "qty": 3,
+          "price": 20.5
+        },
+        {
+          "sku": "SKU-6",
+          "qty": 1,
+          "price": 21.5
+        },
+        {
+          "sku": "SKU-7",
+          "qty": 2,
+          "price": 22.5
+        },
+        {
+          "sku": "SKU-8",
+          "qty": 3,
+          "price": 23.5
+        },
+        {
+          "sku": "SKU-9",
+          "qty": 1,
+          "price": 24.5
+        },
+        {
+          "sku": "SKU-10",
+          "qty": 2,
+          "price": 25.5
+        },
+        {
+          "sku": "SKU-11",
+          "qty": 3,
+          "price": 26.5
+        }
+      ],
+      "audit_log": [
+        {
+          "ts": "2024-01-08T09:25:00Z",
+          "actor": "ops-automation",
+          "action": "order_validated"
+        },
+        {
+          "ts": "2024-01-08T09:27:12Z",
+          "actor": "ava-fulfillment",
+          "action": "label_generated"
+        }
+      ],
+      "operations": [
+        {
+          "name": "Cancel Order",
+          "path": [
+            "Order",
+            "Actions",
+            "Danger",
+            "Cancel"
+          ]
+        },
+        {
+          "name": "Reship",
+          "path": [
+            "Order",
+            "Actions",
+            "Routing",
+            "Warehouses",
+            "Reship"
+          ]
+        },
+        {
+          "name": "Split Shipment",
+          "path": [
+            "Order",
+            "Actions",
+            "Routing",
+            "Splits",
+            "Rules",
+            "Split"
+          ]
+        }
+      ],
+      "flat_payload_seed": 18
+    },
+    "parameters": {
+      "viewport": "desktop",
+      "device": "desktop",
+      "async_delays_ms": {
+        "Base": 120,
+        "Shipping": 320,
+        "Payment": 360,
+        "OperationLog": 460
+      },
+      "simulate_errors": {},
+      "max_module_columns": 3,
+      "payload_complexity": "extreme"
+    },
+    "expectations": {
+      "baseline": {
+        "layout_style": "monolithic_flat",
+        "module_count": 1,
+        "fixed_action_bar": false,
+        "action_exposure_score": 0.28,
+        "async_strategy": "none",
+        "has_skeletons": false,
+        "supports_mobile": false,
+        "responsive_variant": "desktop_only",
+        "error_strategy": "silent",
+        "first_paint_ms": 4800,
+        "dom_depth": 14,
+        "retry_available": false,
+        "performance_band": "slow",
+        "module_sequence": [
+          "monolith"
+        ],
+        "cache_hits": 0,
+        "edge_case_ready": false
+      },
+      "improved": {
+        "layout_style": "card_modular",
+        "module_count": 4,
+        "fixed_action_bar": true,
+        "action_exposure_score": 0.92,
+        "async_strategy": "staggered",
+        "has_skeletons": true,
+        "supports_mobile": true,
+        "responsive_variant": "desktop",
+        "error_strategy": "banner_retry",
+        "first_paint_ms": 1600,
+        "dom_depth": 5,
+        "retry_available": true,
+        "performance_band": "fast",
+        "module_sequence": [
+          "ActionBar",
+          "Base",
+          "Shipping",
+          "Payment",
+          "OperationLog"
+        ],
+        "cache_hits": 3,
+        "edge_case_ready": true
+      }
+    }
+  },
+  {
+    "id": "missing_payment_module",
+    "description": "Payment gateway data is absent and must be handled gracefully.",
+    "classification": "edge-case",
+    "data": {
+      "order_id": "ORD-1002",
+      "status": "Hold",
+      "customer": {
+        "name": "Ari Kline",
+        "tier": "Gold",
+        "contact": {
+          "email": "ari@example.com",
+          "phone": "+1-202-555-0147"
+        }
+      },
+      "shipping": {
+        "method": "NextDay",
+        "address": {
+          "line1": "25 Harbor Rd",
+          "city": "Seattle",
+          "state": "WA",
+          "postal_code": "98101",
+          "country": "USA"
+        },
+        "eta_days": 1,
+        "warehouse": "SEA-05"
+      },
+      "payment": null,
+      "items": [
+        {
+          "sku": "JKT-332",
+          "qty": 1,
+          "price": 320.0
+        },
+        {
+          "sku": "BAG-900",
+          "qty": 2,
+          "price": 52.0
+        }
+      ],
+      "audit_log": [
+        {
+          "ts": "2024-01-08T09:25:00Z",
+          "actor": "ops-automation",
+          "action": "order_validated"
+        },
+        {
+          "ts": "2024-01-08T09:27:12Z",
+          "actor": "ava-fulfillment",
+          "action": "label_generated"
+        }
+      ],
+      "operations": [
+        {
+          "name": "Cancel Order",
+          "path": [
+            "Order",
+            "Danger",
+            "Cancel"
+          ]
+        },
+        {
+          "name": "Reship",
+          "path": [
+            "Order",
+            "More",
+            "Fulfillment",
+            "Reship"
+          ]
+        },
+        {
+          "name": "Modify Address",
+          "path": [
+            "Order",
+            "More",
+            "Address",
+            "Edit"
+          ]
+        }
+      ],
+      "flat_payload_seed": 5
+    },
+    "parameters": {
+      "viewport": "desktop",
+      "device": "desktop",
+      "async_delays_ms": {
+        "Base": 50,
+        "Shipping": 210,
+        "Payment": 0,
+        "OperationLog": 300
+      },
+      "simulate_errors": {
+        "Payment": "missing"
+      },
+      "max_module_columns": 2
+    },
+    "expectations": {
+      "baseline": {
+        "layout_style": "monolithic_flat",
+        "module_count": 1,
+        "fixed_action_bar": false,
+        "action_exposure_score": 0.28,
+        "async_strategy": "none",
+        "has_skeletons": false,
+        "supports_mobile": false,
+        "responsive_variant": "desktop_only",
+        "error_strategy": "silent",
+        "first_paint_ms": 4300,
+        "dom_depth": 9,
+        "retry_available": false,
+        "performance_band": "slow",
+        "module_sequence": [
+          "monolith"
+        ],
+        "cache_hits": 0,
+        "edge_case_ready": false
+      },
+      "improved": {
+        "layout_style": "card_modular",
+        "module_count": 3,
+        "fixed_action_bar": true,
+        "action_exposure_score": 0.92,
+        "async_strategy": "staggered",
+        "has_skeletons": true,
+        "supports_mobile": true,
+        "responsive_variant": "desktop",
+        "error_strategy": "banner_retry",
+        "first_paint_ms": 1200,
+        "dom_depth": 4,
+        "retry_available": true,
+        "performance_band": "fast",
+        "module_sequence": [
+          "ActionBar",
+          "Base",
+          "Shipping",
+          "OperationLog"
+        ],
+        "cache_hits": 1,
+        "edge_case_ready": true
+      }
+    }
+  },
+  {
+    "id": "malformed_payload",
+    "description": "Malformed data types that need normalization and safety checks.",
+    "classification": "error-handling",
+    "data": {
+      "order_id": 404,
+      "status": {
+        "unexpected": "object"
+      },
+      "customer": [
+        "should",
+        "be",
+        "dict"
+      ],
+      "shipping": "string instead of dict",
+      "payment": {
+        "method": null,
+        "amount": "NaN"
+      },
+      "items": "none",
+      "audit_log": null,
+      "operations": "cancel",
+      "flat_payload_seed": 3
+    },
+    "parameters": {
+      "viewport": "desktop",
+      "device": "desktop",
+      "async_delays_ms": {
+        "Base": 90,
+        "Shipping": 190,
+        "Payment": 230,
+        "OperationLog": 310
+      },
+      "simulate_errors": {},
+      "max_module_columns": 1,
+      "allow_normalization": true
+    },
+    "expectations": {
+      "baseline": {
+        "layout_style": "monolithic_flat",
+        "module_count": 1,
+        "fixed_action_bar": false,
+        "action_exposure_score": 0.28,
+        "async_strategy": "none",
+        "has_skeletons": false,
+        "supports_mobile": false,
+        "responsive_variant": "desktop_only",
+        "error_strategy": "silent",
+        "first_paint_ms": 4500,
+        "dom_depth": 9,
+        "retry_available": false,
+        "performance_band": "slow",
+        "module_sequence": [
+          "monolith"
+        ],
+        "cache_hits": 0,
+        "edge_case_ready": false
+      },
+      "improved": {
+        "layout_style": "card_modular",
+        "module_count": 4,
+        "fixed_action_bar": true,
+        "action_exposure_score": 0.92,
+        "async_strategy": "staggered",
+        "has_skeletons": true,
+        "supports_mobile": true,
+        "responsive_variant": "desktop",
+        "error_strategy": "banner_retry",
+        "first_paint_ms": 1500,
+        "dom_depth": 4,
+        "retry_available": true,
+        "performance_band": "fast",
+        "module_sequence": [
+          "ActionBar",
+          "Base",
+          "Shipping",
+          "Payment",
+          "OperationLog"
+        ],
+        "cache_hits": 2,
+        "edge_case_ready": true
+      }
+    }
+  },
+  {
+    "id": "submodule_timeout",
+    "description": "Shipping submodule fails initially and should display error state with retry.",
+    "classification": "error-handling",
+    "data": {
+      "order_id": "ORD-1003",
+      "status": "Partial",
+      "customer": {
+        "name": "Ari Kline",
+        "tier": "Gold",
+        "contact": {
+          "email": "ari@example.com",
+          "phone": "+1-202-555-0147"
+        }
+      },
+      "shipping": {
+        "method": "NextDay",
+        "address": {
+          "line1": "25 Harbor Rd",
+          "city": "Seattle",
+          "state": "WA",
+          "postal_code": "98101",
+          "country": "USA"
+        },
+        "eta_days": 1,
+        "warehouse": "SEA-05"
+      },
+      "payment": {
+        "method": "CreditCard",
+        "amount": 425.35,
+        "currency": "USD",
+        "verified": true,
+        "last4": "7788"
+      },
+      "items": [
+        {
+          "sku": "JKT-332",
+          "qty": 1,
+          "price": 320.0
+        },
+        {
+          "sku": "BAG-900",
+          "qty": 2,
+          "price": 52.0
+        }
+      ],
+      "audit_log": [
+        {
+          "ts": "2024-01-08T09:25:00Z",
+          "actor": "ops-automation",
+          "action": "order_validated"
+        },
+        {
+          "ts": "2024-01-08T09:27:12Z",
+          "actor": "ava-fulfillment",
+          "action": "label_generated"
+        }
+      ],
+      "operations": [
+        {
+          "name": "Cancel Order",
+          "path": [
+            "Order",
+            "Danger",
+            "Cancel"
+          ]
+        },
+        {
+          "name": "Reship",
+          "path": [
+            "Order",
+            "More",
+            "Fulfillment",
+            "Reship"
+          ]
+        },
+        {
+          "name": "Modify Address",
+          "path": [
+            "Order",
+            "More",
+            "Address",
+            "Edit"
+          ]
+        }
+      ],
+      "flat_payload_seed": 5
+    },
+    "parameters": {
+      "viewport": "desktop",
+      "device": "desktop",
+      "async_delays_ms": {
+        "Base": 90,
+        "Shipping": 600,
+        "Payment": 220,
+        "OperationLog": 320
+      },
+      "simulate_errors": {
+        "Shipping": "timeout"
+      },
+      "max_module_columns": 2,
+      "allow_retry": true
+    },
+    "expectations": {
+      "baseline": {
+        "layout_style": "monolithic_flat",
+        "module_count": 1,
+        "fixed_action_bar": false,
+        "action_exposure_score": 0.28,
+        "async_strategy": "none",
+        "has_skeletons": false,
+        "supports_mobile": false,
+        "responsive_variant": "desktop_only",
+        "error_strategy": "silent",
+        "first_paint_ms": 4700,
+        "dom_depth": 9,
+        "retry_available": false,
+        "performance_band": "slow",
+        "module_sequence": [
+          "monolith"
+        ],
+        "cache_hits": 0,
+        "edge_case_ready": false
+      },
+      "improved": {
+        "layout_style": "card_modular",
+        "module_count": 4,
+        "fixed_action_bar": true,
+        "action_exposure_score": 0.92,
+        "async_strategy": "staggered",
+        "has_skeletons": true,
+        "supports_mobile": true,
+        "responsive_variant": "desktop",
+        "error_strategy": "banner_retry",
+        "first_paint_ms": 1650,
+        "dom_depth": 4,
+        "retry_available": true,
+        "performance_band": "fast",
+        "module_sequence": [
+          "ActionBar",
+          "Base",
+          "Payment",
+          "OperationLog",
+          "Shipping"
+        ],
+        "cache_hits": 2,
+        "edge_case_ready": true
+      }
+    }
+  },
+  {
+    "id": "mobile_viewport",
+    "description": "Mobile viewport that requires condensed responsive layout.",
+    "classification": "responsiveness",
+    "data": {
+      "order_id": "ORD-1004",
+      "status": "Delivered",
+      "customer": {
+        "name": "Ari Kline",
+        "tier": "Gold",
+        "contact": {
+          "email": "ari@example.com",
+          "phone": "+1-202-555-0147"
+        }
+      },
+      "shipping": {
+        "method": "NextDay",
+        "address": {
+          "line1": "25 Harbor Rd",
+          "city": "Seattle",
+          "state": "WA",
+          "postal_code": "98101",
+          "country": "USA"
+        },
+        "eta_days": 1,
+        "warehouse": "SEA-05"
+      },
+      "payment": {
+        "method": "CreditCard",
+        "amount": 425.35,
+        "currency": "USD",
+        "verified": true,
+        "last4": "7788"
+      },
+      "items": [
+        {
+          "sku": "JKT-332",
+          "qty": 1,
+          "price": 320.0
+        },
+        {
+          "sku": "BAG-900",
+          "qty": 2,
+          "price": 52.0
+        }
+      ],
+      "audit_log": [
+        {
+          "ts": "2024-01-08T09:25:00Z",
+          "actor": "ops-automation",
+          "action": "order_validated"
+        },
+        {
+          "ts": "2024-01-08T09:27:12Z",
+          "actor": "ava-fulfillment",
+          "action": "label_generated"
+        }
+      ],
+      "operations": [
+        {
+          "name": "Cancel Order",
+          "path": [
+            "Order",
+            "Danger",
+            "Cancel"
+          ]
+        },
+        {
+          "name": "Reship",
+          "path": [
+            "Order",
+            "More",
+            "Fulfillment",
+            "Reship"
+          ]
+        },
+        {
+          "name": "Modify Address",
+          "path": [
+            "Order",
+            "More",
+            "Address",
+            "Edit"
+          ]
+        }
+      ],
+      "flat_payload_seed": 5
+    },
+    "parameters": {
+      "viewport": "mobile",
+      "device": "mobile",
+      "async_delays_ms": {
+        "Base": 70,
+        "Shipping": 190,
+        "Payment": 230,
+        "OperationLog": 300
+      },
+      "simulate_errors": {},
+      "max_module_columns": 1
+    },
+    "expectations": {
+      "baseline": {
+        "layout_style": "monolithic_flat",
+        "module_count": 1,
+        "fixed_action_bar": false,
+        "action_exposure_score": 0.28,
+        "async_strategy": "none",
+        "has_skeletons": false,
+        "supports_mobile": false,
+        "responsive_variant": "desktop_only",
+        "error_strategy": "silent",
+        "first_paint_ms": 4300,
+        "dom_depth": 9,
+        "retry_available": false,
+        "performance_band": "slow",
+        "module_sequence": [
+          "monolith"
+        ],
+        "cache_hits": 0,
+        "edge_case_ready": false
+      },
+      "improved": {
+        "layout_style": "card_modular",
+        "module_count": 4,
+        "fixed_action_bar": true,
+        "action_exposure_score": 0.87,
+        "async_strategy": "staggered",
+        "has_skeletons": true,
+        "supports_mobile": true,
+        "responsive_variant": "mobile_stack",
+        "error_strategy": "banner_retry",
+        "first_paint_ms": 1250,
+        "dom_depth": 4,
+        "retry_available": true,
+        "performance_band": "fast",
+        "module_sequence": [
+          "ActionBar",
+          "Base",
+          "Shipping",
+          "Payment",
+          "OperationLog"
+        ],
+        "cache_hits": 2,
+        "edge_case_ready": true
+      }
+    }
+  }
+]

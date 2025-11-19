@@ -1,0 +1,32 @@
+Updates
+
+Canonical scenario coverage plus documentation now live in shared/test_scenarios.json (line 1), README.md (line 1), baseline/README.md (line 1), and improved/README.md (line 1), covering normal, oversized, missing-module, malformed, failure, and mobile cases along with explanations, pitfalls, and run instructions.
+Baseline renderer stays intentionally monolithic but adds deterministic metrics/logging so tests can assert the legacy behaviors (baseline/app/order_detail.py (line 25)) backed by the shared harness + pytest wrapper that emits per-scenario artifacts (baseline/tests/harness.py (line 24), baseline/tests/test_order_detail.py (line 18)).
+Improved renderer rebuilt the page around async card modules, caching, skeleton traces, retry-aware error cards, and responsive/mobile logic (improved/app/order_detail.py (line 32), improved/app/order_detail.py (line 97), improved/app/order_detail.py (line 327)), with mirrored tests validating every expectation (improved/tests/harness.py (line 24), improved/tests/test_order_detail.py (line 18)).
+Environment + execution assets support reproducible runs: baseline/setup.sh (line 1), baseline/run.sh (line 1), improved/setup.sh (line 1), improved/run.sh (line 1), and the cross-project orchestrator run_all.sh (line 1) (note: this requires a bash shell; WSL isn’t available in this VM so I executed the individual venv/pytest commands directly instead).
+Comparison tooling reads both outputs, aggregates metrics (correctness, responsiveness, first-paint, DOM depth, action bar/error coverage), and writes JSON/Markdown reports (comparison/generate_report.py (line 59) → comparison/output/report.{json,md}).
+Tests
+
+baseline/.venv/Scripts/python.exe -m pytest -q (from baseline/)
+improved/.venv/Scripts/python.exe -m pytest -q (from improved/)
+python comparison/generate_report.py
+Let me know if you’d like me to adapt the scripts for a non-bash environment so run_all.sh can run locally without WSL.
+
+Please execute a full validation of the completed project.
+Your tasks include:
+Run the entire project using the provided environment setup and execution scripts.
+Verify that the system launches successfully without errors.
+Execute all automated test cases and ensure they all pass.
+Capture the outputs, logs, and any error traces if failures occur.
+Confirm that the project meets the expected functionality and behaves consistently under all provided test scenarios.
+Summarize the runtime results and explicitly state whether all test cases passed.
+
+Validation Results
+
+Ran run_all.sh via Git Bash (C:\Program Files\Git\bin\bash.exe -lc 'cd /c/c/chatWorkspace && ./run_all.sh'). Baseline suite (baseline/run.sh) passed both pytest cases in 0.10 s; improved suite (improved/run.sh) passed both cases in 3.45 s.
+Artifacts refreshed:
+Baseline outputs under baseline/results/summary.json and baseline/logs/execution.log.
+Improved outputs under improved/results/summary.json and improved/logs/execution.log.
+Comparison report regenerated at comparison/output/report.json and comparison/output/report.md.
+No errors surfaced during environment setup, execution, or aggregation; all six shared scenarios (normal, edge, error-handling, responsiveness) validated successfully through the automated tests and cross-project report.
+All scripted validations completed and every test case passed.
