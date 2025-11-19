@@ -1,0 +1,6 @@
+[2025-11-19T06:29:52.399324Z] standard_complete status=passed modules=['ActionBar', 'Base', 'Shipping', 'Payment', 'OperationLog'] first_paint=1350ms
+[2025-11-19T06:29:52.399324Z] deep_nested_operations status=passed modules=['ActionBar', 'Base', 'Shipping', 'Payment', 'OperationLog'] first_paint=1600ms
+[2025-11-19T06:29:52.399324Z] missing_payment_module status=passed modules=['ActionBar', 'Base', 'Shipping', 'OperationLog'] first_paint=1200ms
+[2025-11-19T06:29:52.399324Z] malformed_payload status=passed modules=['ActionBar', 'Base', 'Shipping', 'Payment', 'OperationLog'] first_paint=1500ms
+[2025-11-19T06:29:52.399324Z] submodule_timeout status=passed modules=['ActionBar', 'Base', 'Payment', 'OperationLog', 'Shipping'] first_paint=1650ms
+[2025-11-19T06:29:52.399324Z] mobile_viewport status=passed modules=['ActionBar', 'Base', 'Shipping', 'Payment', 'OperationLog'] first_paint=1250ms

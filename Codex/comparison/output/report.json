@@ -1,0 +1,72 @@
+{
+  "generated_at": "2025-11-19T06:30:32.112329Z",
+  "summary": {
+    "baseline": {
+      "profile": "baseline",
+      "total": 6,
+      "passed": 6,
+      "failed": 0,
+      "metrics": {
+        "correctness": 1.0,
+        "responsiveness": 0.0,
+        "error_handling_rate": 1.0,
+        "edge_case_coverage": 1.0
+      },
+      "classification_counts": {
+        "normal": 1,
+        "edge-case": 2,
+        "error-handling": 2,
+        "responsiveness": 1
+      },
+      "generated_at": "2025-11-19T06:29:26.868944Z"
+    },
+    "improved": {
+      "profile": "improved",
+      "total": 6,
+      "passed": 6,
+      "failed": 0,
+      "metrics": {
+        "correctness": 1.0,
+        "responsiveness": 1.0,
+        "error_handling_rate": 1.0,
+        "edge_case_coverage": 1.0
+      },
+      "classification_counts": {
+        "normal": 1,
+        "edge-case": 2,
+        "error-handling": 2,
+        "responsiveness": 1
+      },
+      "generated_at": "2025-11-19T06:29:52.398346Z"
+    }
+  },
+  "detail_metrics": {
+    "baseline": {
+      "avg_first_paint": 4483.33,
+      "avg_dom_depth": 9.83,
+      "action_bar_fix_rate": 0.0,
+      "error_visibility_rate": 0.0
+    },
+    "improved": {
+      "avg_first_paint": 1425.0,
+      "avg_dom_depth": 4.17,
+      "action_bar_fix_rate": 1.0,
+      "error_visibility_rate": 1.0
+    }
+  },
+  "deltas": {
+    "high_level": {
+      "correctness": 0.0,
+      "responsiveness": 1.0,
+      "error_handling_rate": 0.0,
+      "edge_case_coverage": 0.0
+    }
+  },
+  "insights": {
+    "information_hierarchy": "Average DOM depth dropped from 9.83 to 4.17 via modular cards and collapsible logs.",
+    "operation_discoverability": "Fixed action bar coverage improved from 0.0 to 1.0.",
+    "load_time": "Mean first paint fell from 4483.33 ms to 1425.0 ms through async loading and skeleton screens.",
+    "responsiveness": "Responsiveness score rose from 0.0 to 1.0 with a dedicated mobile stack.",
+    "error_handling": "Error banner coverage increased from 0.0 to 1.0, giving explicit retry flows."
+  }
+}

@@ -1,0 +1,1115 @@
+{
+  "status": "passed",
+  "metrics": {
+    "layout_style": "monolithic_flat",
+    "module_count": 1,
+    "fixed_action_bar": false,
+    "action_exposure_score": 0.28,
+    "async_strategy": "none",
+    "has_skeletons": false,
+    "supports_mobile": false,
+    "responsive_variant": "desktop_only",
+    "error_strategy": "silent",
+    "first_paint_ms": 4300,
+    "dom_depth": 9,
+    "retry_available": false,
+    "performance_band": "slow",
+    "module_sequence": [
+      "monolith"
+    ],
+    "cache_hits": 0,
+    "edge_case_ready": false,
+    "field_count": 262
+  },
+  "mismatches": {},
+  "ui_tree": {
+    "type": "monolithic",
+    "title": "Order Detail",
+    "sections": [
+      {
+        "title": "Full Order Dump",
+        "description": "Every captured field displayed in a single scroll.",
+        "fields": [
+          {
+            "key": "order_id",
+            "value": "ORD-1002"
+          },
+          {
+            "key": "status",
+            "value": "Hold"
+          },
+          {
+            "key": "customer.name",
+            "value": "Ari Kline"
+          },
+          {
+            "key": "customer.tier",
+            "value": "Gold"
+          },
+          {
+            "key": "customer.contact.email",
+            "value": "ari@example.com"
+          },
+          {
+            "key": "customer.contact.phone",
+            "value": "+1-202-555-0147"
+          },
+          {
+            "key": "shipping.method",
+            "value": "NextDay"
+          },
+          {
+            "key": "shipping.address.line1",
+            "value": "25 Harbor Rd"
+          },
+          {
+            "key": "shipping.address.city",
+            "value": "Seattle"
+          },
+          {
+            "key": "shipping.address.state",
+            "value": "WA"
+          },
+          {
+            "key": "shipping.address.postal_code",
+            "value": "98101"
+          },
+          {
+            "key": "shipping.address.country",
+            "value": "USA"
+          },
+          {
+            "key": "shipping.eta_days",
+            "value": 1
+          },
+          {
+            "key": "shipping.warehouse",
+            "value": "SEA-05"
+          },
+          {
+            "key": "payment",
+            "value": null
+          },
+          {
+            "key": "items[0].sku",
+            "value": "JKT-332"
+          },
+          {
+            "key": "items[0].qty",
+            "value": 1
+          },
+          {
+            "key": "items[0].price",
+            "value": 320.0
+          },
+          {
+            "key": "items[1].sku",
+            "value": "BAG-900"
+          },
+          {
+            "key": "items[1].qty",
+            "value": 2
+          },
+          {
+            "key": "items[1].price",
+            "value": 52.0
+          },
+          {
+            "key": "audit_log[0].ts",
+            "value": "2024-01-08T09:25:00Z"
+          },
+          {
+            "key": "audit_log[0].actor",
+            "value": "ops-automation"
+          },
+          {
+            "key": "audit_log[0].action",
+            "value": "order_validated"
+          },
+          {
+            "key": "audit_log[1].ts",
+            "value": "2024-01-08T09:27:12Z"
+          },
+          {
+            "key": "audit_log[1].actor",
+            "value": "ava-fulfillment"
+          },
+          {
+            "key": "audit_log[1].action",
+            "value": "label_generated"
+          },
+          {
+            "key": "operations[0].name",
+            "value": "Cancel Order"
+          },
+          {
+            "key": "operations[0].path[0]",
+            "value": "Order"
+          },
+          {
+            "key": "operations[0].path[1]",
+            "value": "Danger"
+          },
+          {
+            "key": "operations[0].path[2]",
+            "value": "Cancel"
+          },
+          {
+            "key": "operations[1].name",
+            "value": "Reship"
+          },
+          {
+            "key": "operations[1].path[0]",
+            "value": "Order"
+          },
+          {
+            "key": "operations[1].path[1]",
+            "value": "More"
+          },
+          {
+            "key": "operations[1].path[2]",
+            "value": "Fulfillment"
+          },
+          {
+            "key": "operations[1].path[3]",
+            "value": "Reship"
+          },
+          {
+            "key": "operations[2].name",
+            "value": "Modify Address"
+          },
+          {
+            "key": "operations[2].path[0]",
+            "value": "Order"
+          },
+          {
+            "key": "operations[2].path[1]",
+            "value": "More"
+          },
+          {
+            "key": "operations[2].path[2]",
+            "value": "Address"
+          },
+          {
+            "key": "operations[2].path[3]",
+            "value": "Edit"
+          },
+          {
+            "key": "flat_payload_seed",
+            "value": 5
+          },
+          {
+            "key": "flat_blob_0",
+            "value": "legacy_field_5_000"
+          },
+          {
+            "key": "flat_blob_1",
+            "value": "legacy_field_5_001"
+          },
+          {
+            "key": "flat_blob_2",
+            "value": "legacy_field_5_002"
+          },
+          {
+            "key": "flat_blob_3",
+            "value": "legacy_field_5_003"
+          },
+          {
+            "key": "flat_blob_4",
+            "value": "legacy_field_5_004"
+          },
+          {
+            "key": "flat_blob_5",
+            "value": "legacy_field_5_005"
+          },
+          {
+            "key": "flat_blob_6",
+            "value": "legacy_field_5_006"
+          },
+          {
+            "key": "flat_blob_7",
+            "value": "legacy_field_5_007"
+          },
+          {
+            "key": "flat_blob_8",
+            "value": "legacy_field_5_008"
+          },
+          {
+            "key": "flat_blob_9",
+            "value": "legacy_field_5_009"
+          },
+          {
+            "key": "flat_blob_10",
+            "value": "legacy_field_5_010"
+          },
+          {
+            "key": "flat_blob_11",
+            "value": "legacy_field_5_011"
+          },
+          {
+            "key": "flat_blob_12",
+            "value": "legacy_field_5_012"
+          },
+          {
+            "key": "flat_blob_13",
+            "value": "legacy_field_5_013"
+          },
+          {
+            "key": "flat_blob_14",
+            "value": "legacy_field_5_014"
+          },
+          {
+            "key": "flat_blob_15",
+            "value": "legacy_field_5_015"
+          },
+          {
+            "key": "flat_blob_16",
+            "value": "legacy_field_5_016"
+          },
+          {
+            "key": "flat_blob_17",
+            "value": "legacy_field_5_017"
+          },
+          {
+            "key": "flat_blob_18",
+            "value": "legacy_field_5_018"
+          },
+          {
+            "key": "flat_blob_19",
+            "value": "legacy_field_5_019"
+          },
+          {
+            "key": "flat_blob_20",
+            "value": "legacy_field_5_020"
+          },
+          {
+            "key": "flat_blob_21",
+            "value": "legacy_field_5_021"
+          },
+          {
+            "key": "flat_blob_22",
+            "value": "legacy_field_5_022"
+          },
+          {
+            "key": "flat_blob_23",
+            "value": "legacy_field_5_023"
+          },
+          {
+            "key": "flat_blob_24",
+            "value": "legacy_field_5_024"
+          },
+          {
+            "key": "flat_blob_25",
+            "value": "legacy_field_5_025"
+          },
+          {
+            "key": "flat_blob_26",
+            "value": "legacy_field_5_026"
+          },
+          {
+            "key": "flat_blob_27",
+            "value": "legacy_field_5_027"
+          },
+          {
+            "key": "flat_blob_28",
+            "value": "legacy_field_5_028"
+          },
+          {
+            "key": "flat_blob_29",
+            "value": "legacy_field_5_029"
+          },
+          {
+            "key": "flat_blob_30",
+            "value": "legacy_field_5_030"
+          },
+          {
+            "key": "flat_blob_31",
+            "value": "legacy_field_5_031"
+          },
+          {
+            "key": "flat_blob_32",
+            "value": "legacy_field_5_032"
+          },
+          {
+            "key": "flat_blob_33",
+            "value": "legacy_field_5_033"
+          },
+          {
+            "key": "flat_blob_34",
+            "value": "legacy_field_5_034"
+          },
+          {
+            "key": "flat_blob_35",
+            "value": "legacy_field_5_035"
+          },
+          {
+            "key": "flat_blob_36",
+            "value": "legacy_field_5_036"
+          },
+          {
+            "key": "flat_blob_37",
+            "value": "legacy_field_5_037"
+          },
+          {
+            "key": "flat_blob_38",
+            "value": "legacy_field_5_038"
+          },
+          {
+            "key": "flat_blob_39",
+            "value": "legacy_field_5_039"
+          },
+          {
+            "key": "flat_blob_40",
+            "value": "legacy_field_5_040"
+          },
+          {
+            "key": "flat_blob_41",
+            "value": "legacy_field_5_041"
+          },
+          {
+            "key": "flat_blob_42",
+            "value": "legacy_field_5_042"
+          },
+          {
+            "key": "flat_blob_43",
+            "value": "legacy_field_5_043"
+          },
+          {
+            "key": "flat_blob_44",
+            "value": "legacy_field_5_044"
+          },
+          {
+            "key": "flat_blob_45",
+            "value": "legacy_field_5_045"
+          },
+          {
+            "key": "flat_blob_46",
+            "value": "legacy_field_5_046"
+          },
+          {
+            "key": "flat_blob_47",
+            "value": "legacy_field_5_047"
+          },
+          {
+            "key": "flat_blob_48",
+            "value": "legacy_field_5_048"
+          },
+          {
+            "key": "flat_blob_49",
+            "value": "legacy_field_5_049"
+          },
+          {
+            "key": "flat_blob_50",
+            "value": "legacy_field_5_050"
+          },
+          {
+            "key": "flat_blob_51",
+            "value": "legacy_field_5_051"
+          },
+          {
+            "key": "flat_blob_52",
+            "value": "legacy_field_5_052"
+          },
+          {
+            "key": "flat_blob_53",
+            "value": "legacy_field_5_053"
+          },
+          {
+            "key": "flat_blob_54",
+            "value": "legacy_field_5_054"
+          },
+          {
+            "key": "flat_blob_55",
+            "value": "legacy_field_5_055"
+          },
+          {
+            "key": "flat_blob_56",
+            "value": "legacy_field_5_056"
+          },
+          {
+            "key": "flat_blob_57",
+            "value": "legacy_field_5_057"
+          },
+          {
+            "key": "flat_blob_58",
+            "value": "legacy_field_5_058"
+          },
+          {
+            "key": "flat_blob_59",
+            "value": "legacy_field_5_059"
+          },
+          {
+            "key": "flat_blob_60",
+            "value": "legacy_field_5_060"
+          },
+          {
+            "key": "flat_blob_61",
+            "value": "legacy_field_5_061"
+          },
+          {
+            "key": "flat_blob_62",
+            "value": "legacy_field_5_062"
+          },
+          {
+            "key": "flat_blob_63",
+            "value": "legacy_field_5_063"
+          },
+          {
+            "key": "flat_blob_64",
+            "value": "legacy_field_5_064"
+          },
+          {
+            "key": "flat_blob_65",
+            "value": "legacy_field_5_065"
+          },
+          {
+            "key": "flat_blob_66",
+            "value": "legacy_field_5_066"
+          },
+          {
+            "key": "flat_blob_67",
+            "value": "legacy_field_5_067"
+          },
+          {
+            "key": "flat_blob_68",
+            "value": "legacy_field_5_068"
+          },
+          {
+            "key": "flat_blob_69",
+            "value": "legacy_field_5_069"
+          },
+          {
+            "key": "flat_blob_70",
+            "value": "legacy_field_5_070"
+          },
+          {
+            "key": "flat_blob_71",
+            "value": "legacy_field_5_071"
+          },
+          {
+            "key": "flat_blob_72",
+            "value": "legacy_field_5_072"
+          },
+          {
+            "key": "flat_blob_73",
+            "value": "legacy_field_5_073"
+          },
+          {
+            "key": "flat_blob_74",
+            "value": "legacy_field_5_074"
+          },
+          {
+            "key": "flat_blob_75",
+            "value": "legacy_field_5_075"
+          },
+          {
+            "key": "flat_blob_76",
+            "value": "legacy_field_5_076"
+          },
+          {
+            "key": "flat_blob_77",
+            "value": "legacy_field_5_077"
+          },
+          {
+            "key": "flat_blob_78",
+            "value": "legacy_field_5_078"
+          },
+          {
+            "key": "flat_blob_79",
+            "value": "legacy_field_5_079"
+          },
+          {
+            "key": "flat_blob_80",
+            "value": "legacy_field_5_080"
+          },
+          {
+            "key": "flat_blob_81",
+            "value": "legacy_field_5_081"
+          },
+          {
+            "key": "flat_blob_82",
+            "value": "legacy_field_5_082"
+          },
+          {
+            "key": "flat_blob_83",
+            "value": "legacy_field_5_083"
+          },
+          {
+            "key": "flat_blob_84",
+            "value": "legacy_field_5_084"
+          },
+          {
+            "key": "flat_blob_85",
+            "value": "legacy_field_5_085"
+          },
+          {
+            "key": "flat_blob_86",
+            "value": "legacy_field_5_086"
+          },
+          {
+            "key": "flat_blob_87",
+            "value": "legacy_field_5_087"
+          },
+          {
+            "key": "flat_blob_88",
+            "value": "legacy_field_5_088"
+          },
+          {
+            "key": "flat_blob_89",
+            "value": "legacy_field_5_089"
+          },
+          {
+            "key": "flat_blob_90",
+            "value": "legacy_field_5_090"
+          },
+          {
+            "key": "flat_blob_91",
+            "value": "legacy_field_5_091"
+          },
+          {
+            "key": "flat_blob_92",
+            "value": "legacy_field_5_092"
+          },
+          {
+            "key": "flat_blob_93",
+            "value": "legacy_field_5_093"
+          },
+          {
+            "key": "flat_blob_94",
+            "value": "legacy_field_5_094"
+          },
+          {
+            "key": "flat_blob_95",
+            "value": "legacy_field_5_095"
+          },
+          {
+            "key": "flat_blob_96",
+            "value": "legacy_field_5_096"
+          },
+          {
+            "key": "flat_blob_97",
+            "value": "legacy_field_5_097"
+          },
+          {
+            "key": "flat_blob_98",
+            "value": "legacy_field_5_098"
+          },
+          {
+            "key": "flat_blob_99",
+            "value": "legacy_field_5_099"
+          },
+          {
+            "key": "flat_blob_100",
+            "value": "legacy_field_5_100"
+          },
+          {
+            "key": "flat_blob_101",
+            "value": "legacy_field_5_101"
+          },
+          {
+            "key": "flat_blob_102",
+            "value": "legacy_field_5_102"
+          },
+          {
+            "key": "flat_blob_103",
+            "value": "legacy_field_5_103"
+          },
+          {
+            "key": "flat_blob_104",
+            "value": "legacy_field_5_104"
+          },
+          {
+            "key": "flat_blob_105",
+            "value": "legacy_field_5_105"
+          },
+          {
+            "key": "flat_blob_106",
+            "value": "legacy_field_5_106"
+          },
+          {
+            "key": "flat_blob_107",
+            "value": "legacy_field_5_107"
+          },
+          {
+            "key": "flat_blob_108",
+            "value": "legacy_field_5_108"
+          },
+          {
+            "key": "flat_blob_109",
+            "value": "legacy_field_5_109"
+          },
+          {
+            "key": "flat_blob_110",
+            "value": "legacy_field_5_110"
+          },
+          {
+            "key": "flat_blob_111",
+            "value": "legacy_field_5_111"
+          },
+          {
+            "key": "flat_blob_112",
+            "value": "legacy_field_5_112"
+          },
+          {
+            "key": "flat_blob_113",
+            "value": "legacy_field_5_113"
+          },
+          {
+            "key": "flat_blob_114",
+            "value": "legacy_field_5_114"
+          },
+          {
+            "key": "flat_blob_115",
+            "value": "legacy_field_5_115"
+          },
+          {
+            "key": "flat_blob_116",
+            "value": "legacy_field_5_116"
+          },
+          {
+            "key": "flat_blob_117",
+            "value": "legacy_field_5_117"
+          },
+          {
+            "key": "flat_blob_118",
+            "value": "legacy_field_5_118"
+          },
+          {
+            "key": "flat_blob_119",
+            "value": "legacy_field_5_119"
+          },
+          {
+            "key": "flat_blob_120",
+            "value": "legacy_field_5_120"
+          },
+          {
+            "key": "flat_blob_121",
+            "value": "legacy_field_5_121"
+          },
+          {
+            "key": "flat_blob_122",
+            "value": "legacy_field_5_122"
+          },
+          {
+            "key": "flat_blob_123",
+            "value": "legacy_field_5_123"
+          },
+          {
+            "key": "flat_blob_124",
+            "value": "legacy_field_5_124"
+          },
+          {
+            "key": "flat_blob_125",
+            "value": "legacy_field_5_125"
+          },
+          {
+            "key": "flat_blob_126",
+            "value": "legacy_field_5_126"
+          },
+          {
+            "key": "flat_blob_127",
+            "value": "legacy_field_5_127"
+          },
+          {
+            "key": "flat_blob_128",
+            "value": "legacy_field_5_128"
+          },
+          {
+            "key": "flat_blob_129",
+            "value": "legacy_field_5_129"
+          },
+          {
+            "key": "flat_blob_130",
+            "value": "legacy_field_5_130"
+          },
+          {
+            "key": "flat_blob_131",
+            "value": "legacy_field_5_131"
+          },
+          {
+            "key": "flat_blob_132",
+            "value": "legacy_field_5_132"
+          },
+          {
+            "key": "flat_blob_133",
+            "value": "legacy_field_5_133"
+          },
+          {
+            "key": "flat_blob_134",
+            "value": "legacy_field_5_134"
+          },
+          {
+            "key": "flat_blob_135",
+            "value": "legacy_field_5_135"
+          },
+          {
+            "key": "flat_blob_136",
+            "value": "legacy_field_5_136"
+          },
+          {
+            "key": "flat_blob_137",
+            "value": "legacy_field_5_137"
+          },
+          {
+            "key": "flat_blob_138",
+            "value": "legacy_field_5_138"
+          },
+          {
+            "key": "flat_blob_139",
+            "value": "legacy_field_5_139"
+          },
+          {
+            "key": "flat_blob_140",
+            "value": "legacy_field_5_140"
+          },
+          {
+            "key": "flat_blob_141",
+            "value": "legacy_field_5_141"
+          },
+          {
+            "key": "flat_blob_142",
+            "value": "legacy_field_5_142"
+          },
+          {
+            "key": "flat_blob_143",
+            "value": "legacy_field_5_143"
+          },
+          {
+            "key": "flat_blob_144",
+            "value": "legacy_field_5_144"
+          },
+          {
+            "key": "flat_blob_145",
+            "value": "legacy_field_5_145"
+          },
+          {
+            "key": "flat_blob_146",
+            "value": "legacy_field_5_146"
+          },
+          {
+            "key": "flat_blob_147",
+            "value": "legacy_field_5_147"
+          },
+          {
+            "key": "flat_blob_148",
+            "value": "legacy_field_5_148"
+          },
+          {
+            "key": "flat_blob_149",
+            "value": "legacy_field_5_149"
+          },
+          {
+            "key": "flat_blob_150",
+            "value": "legacy_field_5_150"
+          },
+          {
+            "key": "flat_blob_151",
+            "value": "legacy_field_5_151"
+          },
+          {
+            "key": "flat_blob_152",
+            "value": "legacy_field_5_152"
+          },
+          {
+            "key": "flat_blob_153",
+            "value": "legacy_field_5_153"
+          },
+          {
+            "key": "flat_blob_154",
+            "value": "legacy_field_5_154"
+          },
+          {
+            "key": "flat_blob_155",
+            "value": "legacy_field_5_155"
+          },
+          {
+            "key": "flat_blob_156",
+            "value": "legacy_field_5_156"
+          },
+          {
+            "key": "flat_blob_157",
+            "value": "legacy_field_5_157"
+          },
+          {
+            "key": "flat_blob_158",
+            "value": "legacy_field_5_158"
+          },
+          {
+            "key": "flat_blob_159",
+            "value": "legacy_field_5_159"
+          },
+          {
+            "key": "flat_blob_160",
+            "value": "legacy_field_5_160"
+          },
+          {
+            "key": "flat_blob_161",
+            "value": "legacy_field_5_161"
+          },
+          {
+            "key": "flat_blob_162",
+            "value": "legacy_field_5_162"
+          },
+          {
+            "key": "flat_blob_163",
+            "value": "legacy_field_5_163"
+          },
+          {
+            "key": "flat_blob_164",
+            "value": "legacy_field_5_164"
+          },
+          {
+            "key": "flat_blob_165",
+            "value": "legacy_field_5_165"
+          },
+          {
+            "key": "flat_blob_166",
+            "value": "legacy_field_5_166"
+          },
+          {
+            "key": "flat_blob_167",
+            "value": "legacy_field_5_167"
+          },
+          {
+            "key": "flat_blob_168",
+            "value": "legacy_field_5_168"
+          },
+          {
+            "key": "flat_blob_169",
+            "value": "legacy_field_5_169"
+          },
+          {
+            "key": "flat_blob_170",
+            "value": "legacy_field_5_170"
+          },
+          {
+            "key": "flat_blob_171",
+            "value": "legacy_field_5_171"
+          },
+          {
+            "key": "flat_blob_172",
+            "value": "legacy_field_5_172"
+          },
+          {
+            "key": "flat_blob_173",
+            "value": "legacy_field_5_173"
+          },
+          {
+            "key": "flat_blob_174",
+            "value": "legacy_field_5_174"
+          },
+          {
+            "key": "flat_blob_175",
+            "value": "legacy_field_5_175"
+          },
+          {
+            "key": "flat_blob_176",
+            "value": "legacy_field_5_176"
+          },
+          {
+            "key": "flat_blob_177",
+            "value": "legacy_field_5_177"
+          },
+          {
+            "key": "flat_blob_178",
+            "value": "legacy_field_5_178"
+          },
+          {
+            "key": "flat_blob_179",
+            "value": "legacy_field_5_179"
+          },
+          {
+            "key": "flat_blob_180",
+            "value": "legacy_field_5_180"
+          },
+          {
+            "key": "flat_blob_181",
+            "value": "legacy_field_5_181"
+          },
+          {
+            "key": "flat_blob_182",
+            "value": "legacy_field_5_182"
+          },
+          {
+            "key": "flat_blob_183",
+            "value": "legacy_field_5_183"
+          },
+          {
+            "key": "flat_blob_184",
+            "value": "legacy_field_5_184"
+          },
+          {
+            "key": "flat_blob_185",
+            "value": "legacy_field_5_185"
+          },
+          {
+            "key": "flat_blob_186",
+            "value": "legacy_field_5_186"
+          },
+          {
+            "key": "flat_blob_187",
+            "value": "legacy_field_5_187"
+          },
+          {
+            "key": "flat_blob_188",
+            "value": "legacy_field_5_188"
+          },
+          {
+            "key": "flat_blob_189",
+            "value": "legacy_field_5_189"
+          },
+          {
+            "key": "flat_blob_190",
+            "value": "legacy_field_5_190"
+          },
+          {
+            "key": "flat_blob_191",
+            "value": "legacy_field_5_191"
+          },
+          {
+            "key": "flat_blob_192",
+            "value": "legacy_field_5_192"
+          },
+          {
+            "key": "flat_blob_193",
+            "value": "legacy_field_5_193"
+          },
+          {
+            "key": "flat_blob_194",
+            "value": "legacy_field_5_194"
+          },
+          {
+            "key": "flat_blob_195",
+            "value": "legacy_field_5_195"
+          },
+          {
+            "key": "flat_blob_196",
+            "value": "legacy_field_5_196"
+          },
+          {
+            "key": "flat_blob_197",
+            "value": "legacy_field_5_197"
+          },
+          {
+            "key": "flat_blob_198",
+            "value": "legacy_field_5_198"
+          },
+          {
+            "key": "flat_blob_199",
+            "value": "legacy_field_5_199"
+          },
+          {
+            "key": "flat_blob_200",
+            "value": "legacy_field_5_200"
+          },
+          {
+            "key": "flat_blob_201",
+            "value": "legacy_field_5_201"
+          },
+          {
+            "key": "flat_blob_202",
+            "value": "legacy_field_5_202"
+          },
+          {
+            "key": "flat_blob_203",
+            "value": "legacy_field_5_203"
+          },
+          {
+            "key": "flat_blob_204",
+            "value": "legacy_field_5_204"
+          },
+          {
+            "key": "flat_blob_205",
+            "value": "legacy_field_5_205"
+          },
+          {
+            "key": "flat_blob_206",
+            "value": "legacy_field_5_206"
+          },
+          {
+            "key": "flat_blob_207",
+            "value": "legacy_field_5_207"
+          },
+          {
+            "key": "flat_blob_208",
+            "value": "legacy_field_5_208"
+          },
+          {
+            "key": "flat_blob_209",
+            "value": "legacy_field_5_209"
+          },
+          {
+            "key": "flat_blob_210",
+            "value": "legacy_field_5_210"
+          },
+          {
+            "key": "flat_blob_211",
+            "value": "legacy_field_5_211"
+          },
+          {
+            "key": "flat_blob_212",
+            "value": "legacy_field_5_212"
+          },
+          {
+            "key": "flat_blob_213",
+            "value": "legacy_field_5_213"
+          },
+          {
+            "key": "flat_blob_214",
+            "value": "legacy_field_5_214"
+          },
+          {
+            "key": "flat_blob_215",
+            "value": "legacy_field_5_215"
+          },
+          {
+            "key": "flat_blob_216",
+            "value": "legacy_field_5_216"
+          },
+          {
+            "key": "flat_blob_217",
+            "value": "legacy_field_5_217"
+          },
+          {
+            "key": "flat_blob_218",
+            "value": "legacy_field_5_218"
+          },
+          {
+            "key": "flat_blob_219",
+            "value": "legacy_field_5_219"
+          }
+        ]
+      }
+    ],
+    "operations": [
+      {
+        "name": "Cancel Order",
+        "path": [
+          "Order",
+          "Danger",
+          "Cancel"
+        ]
+      },
+      {
+        "name": "Reship",
+        "path": [
+          "Order",
+          "More",
+          "Fulfillment",
+          "Reship"
+        ]
+      },
+      {
+        "name": "Modify Address",
+        "path": [
+          "Order",
+          "More",
+          "Address",
+          "Edit"
+        ]
+      }
+    ]
+  },
+  "loading_trace": [],
+  "timestamp": "2025-11-19T06:29:26.863868Z"
+}
