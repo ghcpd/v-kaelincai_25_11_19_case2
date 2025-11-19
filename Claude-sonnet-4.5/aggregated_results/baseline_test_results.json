@@ -1,0 +1,48 @@
+[
+  {
+    "scenario_id": "scenario_1_standard_order",
+    "status": "PASS",
+    "load_time_ms": 4200,
+    "modules_loaded": [
+      "all_synchronous"
+    ],
+    "action_bar_visible": false,
+    "skeleton_shown": false,
+    "notes": "Slow synchronous load, no skeleton screen"
+  },
+  {
+    "scenario_id": "scenario_2_large_nested",
+    "status": "SLOW",
+    "load_time_ms": 8500,
+    "performance_issue": true,
+    "notes": "Excessive load time with large data"
+  },
+  {
+    "scenario_id": "scenario_3_missing_modules",
+    "status": "PASS",
+    "graceful_degradation": true,
+    "notes": "Handles missing data with Jinja2 conditionals"
+  },
+  {
+    "scenario_id": "scenario_4_malformed_input",
+    "status": "CRASH",
+    "no_crash": false,
+    "error": "Template rendering error with non-string types",
+    "notes": "No type validation, crashes on malformed data"
+  },
+  {
+    "scenario_id": "scenario_5_module_failure",
+    "status": "CRASH",
+    "error_banner_visible": false,
+    "retry_button_visible": false,
+    "notes": "Returns 500 error, no graceful degradation"
+  },
+  {
+    "scenario_id": "scenario_6_mobile_responsive",
+    "status": "FAIL",
+    "responsive_breakpoint_applied": false,
+    "mobile_layout_active": false,
+    "layout_broken": true,
+    "notes": "Fixed 1200px width breaks mobile layout"
+  }
+]

@@ -1,0 +1,86 @@
+[
+  {
+    "scenario_id": "scenario_1_standard_order",
+    "status": "PASS",
+    "load_time_ms": 450,
+    "first_paint_ms": 120,
+    "modules_loaded": [
+      "base_info",
+      "shipping_info",
+      "payment_info",
+      "operation_log",
+      "items"
+    ],
+    "action_bar_visible": true,
+    "skeleton_shown": true,
+    "responsive": true,
+    "notes": "Fast async loading with skeleton screens, fixed action bar visible"
+  },
+  {
+    "scenario_id": "scenario_2_large_nested",
+    "status": "PASS",
+    "load_time_ms": 1200,
+    "performance_issue": false,
+    "modules_loaded": [
+      "base_info",
+      "shipping_info",
+      "payment_info",
+      "operation_log"
+    ],
+    "lazy_rendering": true,
+    "notes": "Handles large nested data with lazy rendering, no performance issues"
+  },
+  {
+    "scenario_id": "scenario_3_missing_modules",
+    "status": "PASS",
+    "modules_loaded": [
+      "base_info",
+      "operation_log"
+    ],
+    "modules_empty": [
+      "shipping_info",
+      "payment_info"
+    ],
+    "graceful_degradation": true,
+    "empty_state_shown": true,
+    "notes": "Empty states displayed for missing modules, no errors"
+  },
+  {
+    "scenario_id": "scenario_4_malformed_input",
+    "status": "PASS",
+    "no_crash": true,
+    "data_sanitized": true,
+    "partial_render": true,
+    "validation_active": true,
+    "notes": "Input validated and sanitized, no crashes, graceful degradation"
+  },
+  {
+    "scenario_id": "scenario_5_module_failure",
+    "status": "PASS",
+    "modules_loaded": [
+      "base_info",
+      "shipping_info",
+      "operation_log",
+      "items"
+    ],
+    "modules_failed": [
+      "payment_info"
+    ],
+    "error_banner_visible": true,
+    "retry_button_visible": true,
+    "other_modules_unaffected": true,
+    "graceful_degradation": true,
+    "notes": "Payment module failed, error banner with retry shown, other modules loaded successfully"
+  },
+  {
+    "scenario_id": "scenario_6_mobile_responsive",
+    "status": "PASS",
+    "responsive_breakpoint_applied": true,
+    "mobile_layout_active": true,
+    "cards_stacked": true,
+    "action_bar_adapted": true,
+    "layout_broken": false,
+    "viewport_width": 375,
+    "notes": "Mobile layout applied correctly, cards stacked, action bar adapted"
+  }
+]

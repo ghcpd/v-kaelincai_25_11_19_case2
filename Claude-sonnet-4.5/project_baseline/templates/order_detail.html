@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Order Detail - {{ order.order_id }}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+</head>
+<body>
+    <!-- BASELINE: Monolithic, flat, unstructured layout -->
+    <div class="baseline-container">
+        <h1>Order Details</h1>
+        
+        <!-- Hidden actions in dropdown menu (poor discoverability) -->
+        <div class="actions-dropdown">
+            <button onclick="toggleActions()">Actions ▼</button>
+            <div id="actionsMenu" class="actions-menu" style="display: none;">
+                <a href="#" onclick="alert('Cancel order')">Cancel Order</a>
+                <a href="#" onclick="alert('Reship')">Reship</a>
+                <a href="#" onclick="alert('Modify address')">Modify Address</a>
+                <a href="#" onclick="alert('Refund')">Process Refund</a>
+                <a href="#" onclick="alert('Add note')">Add Internal Note</a>
+            </div>
+        </div>
+
+        <!-- All fields rendered flat in one giant list -->
+        <div class="flat-fields">
+            <h2>Order ID: {{ order.order_id }}</h2>
+            
+            <!-- Base Info - no structure -->
+            {% if order.base_info %}
+            <div class="field-group">
+                <p><strong>Customer Name:</strong> {{ order.base_info.customer_name }}</p>
+                <p><strong>Customer Email:</strong> {{ order.base_info.customer_email }}</p>
+                <p><strong>Customer Phone:</strong> {{ order.base_info.get('customer_phone', 'N/A') }}</p>
+                <p><strong>Order Date:</strong> {{ order.base_info.order_date }}</p>
+                <p><strong>Order Status:</strong> {{ order.base_info.order_status }}</p>
+                <p><strong>Total Amount:</strong> {{ order.base_info.currency }} {{ order.base_info.total_amount }}</p>
+                <p><strong>Payment Method:</strong> {{ order.base_info.get('payment_method', 'N/A') }}</p>
+                <p><strong>Sales Rep:</strong> {{ order.base_info.get('sales_rep', 'N/A') }}</p>
+                
+                {% if order.base_info.get('custom_fields') %}
+                <p><strong>Custom Fields:</strong> {{ order.base_info.custom_fields }}</p>
+                {% endif %}
+            </div>
+            {% endif %}
+
+            <!-- Shipping Info - mixed with everything else -->
+            {% if order.shipping_info %}
+            <div class="field-group">
+                <h3>Shipping Information</h3>
+                <p><strong>Street:</strong> {{ order.shipping_info.shipping_address.street }}</p>
+                <p><strong>City:</strong> {{ order.shipping_info.shipping_address.city }}</p>
+                <p><strong>State:</strong> {{ order.shipping_info.shipping_address.state }}</p>
+                <p><strong>Postal Code:</strong> {{ order.shipping_info.shipping_address.postal_code }}</p>
+                <p><strong>Country:</strong> {{ order.shipping_info.shipping_address.country }}</p>
+                {% if order.shipping_info.shipping_address.get('additional_info') %}
+                <p><strong>Additional Info:</strong> {{ order.shipping_info.shipping_address.additional_info }}</p>
+                {% endif %}
+                <p><strong>Shipping Method:</strong> {{ order.shipping_info.get('shipping_method', 'N/A') }}</p>
+                <p><strong>Estimated Delivery:</strong> {{ order.shipping_info.get('estimated_delivery', 'N/A') }}</p>
+                <p><strong>Tracking Number:</strong> {{ order.shipping_info.get('tracking_number', 'N/A') }}</p>
+                <p><strong>Carrier:</strong> {{ order.shipping_info.get('carrier', 'N/A') }}</p>
+            </div>
+            {% endif %}
+
+            <!-- Payment Info - no separation -->
+            {% if order.payment_info %}
+            <div class="field-group">
+                <h3>Payment Information</h3>
+                <p><strong>Card Type:</strong> {{ order.payment_info.get('card_type', 'N/A') }}</p>
+                <p><strong>Card Last 4:</strong> {{ order.payment_info.get('card_last4', 'N/A') }}</p>
+                <p><strong>PO Number:</strong> {{ order.payment_info.get('po_number', 'N/A') }}</p>
+                {% if order.payment_info.get('billing_address') %}
+                <p><strong>Billing Street:</strong> {{ order.payment_info.billing_address.street }}</p>
+                <p><strong>Billing City:</strong> {{ order.payment_info.billing_address.city }}</p>
+                <p><strong>Billing State:</strong> {{ order.payment_info.billing_address.state }}</p>
+                <p><strong>Billing Postal:</strong> {{ order.payment_info.billing_address.postal_code }}</p>
+                {% endif %}
+                <p><strong>Transaction ID:</strong> {{ order.payment_info.get('transaction_id', 'N/A') }}</p>
+                <p><strong>Auth Code:</strong> {{ order.payment_info.get('authorization_code', 'N/A') }}</p>
+                
+                {% if order.payment_info.get('approval_chain') %}
+                <p><strong>Approval Chain:</strong></p>
+                <ul>
+                    {% for approval in order.payment_info.approval_chain %}
+                    <li>Level {{ approval.level }}: {{ approval.approver }} - {{ approval.status }}</li>
+                    {% endfor %}
+                </ul>
+                {% endif %}
+            </div>
+            {% endif %}
+
+            <!-- Items - flat list -->
+            {% if order.items %}
+            <div class="field-group">
+                <h3>Order Items</h3>
+                {% for item in order.items %}
+                <p><strong>SKU:</strong> {{ item.get('sku', 'N/A') }} | 
+                   <strong>Name:</strong> {{ item.get('name', 'N/A') }} | 
+                   <strong>Qty:</strong> {{ item.get('quantity', 'N/A') }} | 
+                   <strong>Price:</strong> {{ item.get('unit_price', 'N/A') }}</p>
+                {% endfor %}
+            </div>
+            {% endif %}
+
+            <!-- Operation Log - buried at bottom -->
+            {% if order.operation_log %}
+            <div class="field-group">
+                <h3>Operation Log</h3>
+                {% for log in order.operation_log %}
+                <p>{{ log.timestamp }} - {{ log.action }} by {{ log.user }}: {{ log.details }}</p>
+                {% endfor %}
+            </div>
+            {% endif %}
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>

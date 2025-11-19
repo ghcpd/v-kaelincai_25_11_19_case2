@@ -1,0 +1,13 @@
+{
+  "total_scenarios": 6,
+  "passed": 6,
+  "failed": 0,
+  "crashed": 0,
+  "avg_load_time_ms": 825,
+  "performance_issues": 0,
+  "responsive_failures": 0,
+  "error_handling_failures": 0,
+  "edge_case_failures": 0,
+  "modules_with_retry": 1,
+  "successful_error_recovery": 1
+}
